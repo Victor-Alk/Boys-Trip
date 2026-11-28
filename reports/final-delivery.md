@@ -13,7 +13,7 @@ Date: 2026-11-27 (updated 2026-11-28) · Live site: https://victor-alk.github.io
 | Budget (realistic, flights incl.) | 16 ≤ €2,000 · 25 at €2,001–2,500 · 16 > €2,500 |
 | Rankable today | 19 (eligible, ≤ €2,500, no material budget uncertainty) |
 | Website build | Passing (local and GitHub Actions) |
-| Backend | Deployed as an Apps Script web app on the existing spreadsheet; real sign-in and evaluation verified on the live site (2026-11-28). Re-deployed the same day with all 57 destinations, proposals and the admin API: the new web-app URL answers `health`/`config` (57 destination ids), an admin call succeeds, novelty is uploaded for 57 destinations, and the site's build points at the new URL. A real vote on a D21+ destination has not been made yet |
+| Backend | Deployed as an Apps Script web app on the existing spreadsheet; real sign-in and evaluation verified on the live site (2026-11-28). Re-deployed the same day with all 57 destinations, proposals and the admin API: the new web-app URL answers `health`/`config` (57 destination ids), an admin call succeeds, novelty is uploaded for 57 destinations, and the site's build points at the new URL. a real vote on a D21+ destination was saved on the live site (confirmed by the user, 2026-11-28) |
 | Deployment | GitHub Pages live via `.github/workflows/deploy.yml`, connected to the backend through the repository variable `VITE_APPS_SCRIPT_URL` (no longer in demo mode) |
 
 ## Agent execution report (agents actually spawned)
