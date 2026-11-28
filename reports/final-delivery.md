@@ -13,7 +13,7 @@ Date: 2026-11-27 (updated 2026-11-28) · Live site: https://victor-alk.github.io
 | Budget (realistic, flights incl.) | 16 ≤ €2,000 · 25 at €2,001–2,500 · 16 > €2,500 |
 | Rankable today | 19 (eligible, ≤ €2,500, no material budget uncertainty) |
 | Website build | Passing (local and GitHub Actions) |
-| Backend | Deployed as an Apps Script web app on the existing spreadsheet; real sign-in and evaluation verified on the live site (2026-11-28). **The live deployment predates D21–D57 and the proposals feature: votes on D21–D57 and proposals fail until `backend/dist/ExpeditionBackend.gs` is re-pasted (checklist below)** |
+| Backend | Deployed as an Apps Script web app on the existing spreadsheet; real sign-in and evaluation verified on the live site (2026-11-28). Re-deployed the same day with all 57 destinations, proposals and the admin API: the new web-app URL answers `health`/`config` (57 destination ids), an admin call succeeds, novelty is uploaded for 57 destinations, and the site's build points at the new URL. A real vote on a D21+ destination has not been made yet |
 | Deployment | GitHub Pages live via `.github/workflows/deploy.yml`, connected to the backend through the repository variable `VITE_APPS_SCRIPT_URL` (no longer in demo mode) |
 
 ## Agent execution report (agents actually spawned)
@@ -59,8 +59,8 @@ Done: backend pasted and set up, access codes generated, web app deployed with a
 1. **Spreadsheet → Share → General access → Restricted** — confirm this is set: the spreadsheet ID is public in this repository.
 2. ~~Paste the backend and run setup~~ — done (guide: `docs/deployment/apps-script.md`; re-paste `backend/dist/ExpeditionBackend.gs` after backend changes).
 3. ~~Generate access codes~~ — done. Give each friend only their own code, privately.
-4. **Re-paste `backend/dist/ExpeditionBackend.gs`** (it registers all 57 destinations and adds proposals), then Deploy › Manage deployments › edit › New version. Optionally add the `ADMIN_KEY_HASH` Script Property (`npm run admin-key` prints it) so proposals can be read and new destinations registered without another paste.
-5. Update the `NOVELTY_DATA` Script Property: `npm run prompts -- novelty` once `ADMIN_KEY_HASH` is set, or paste `private/NOVELTY_DATA.script-property.txt` by hand (57 entries).
+4. ~~Re-paste the backend and add `ADMIN_KEY_HASH`~~ — done (2026-11-28, new deployment URL now in `VITE_APPS_SCRIPT_URL`). The previous deployment still runs the old code; archive it under Deploy › Manage deployments.
+5. ~~Upload novelty~~ — done for 57 destinations (`npm run prompts -- novelty`; rerun after adding destinations).
 6. ~~Deploy as web app and connect the site~~ — done: the `/exec` URL is set as the repository variable `VITE_APPS_SCRIPT_URL` (Settings › Secrets and variables › Actions › Variables); changing it requires re-running the deploy workflow.
 7. ~~Test one real evaluation~~ — done. If `SHEET_NAMESPACE` is still set in Script Properties, delete it so votes go to the real `Responses` tab.
 8. Decide departure airports and replace the CDG reference fares with real quotes.
