@@ -30,7 +30,7 @@ async function browserText(page: Page): Promise<string> {
 }
 
 async function heatmapVisible(page: Page, country: string): Promise<number> {
-  await page.goto('#/group-results');
+  await page.goto('#/group-results/insights');
   await expect(page.getByRole('heading', { name: 'Participant comparison' })).toBeVisible();
   const section = page.locator('section', { has: page.getByRole('heading', { name: 'Participant comparison' }) });
   const cells = section.locator('tbody tr', { hasText: country }).first().locator('td[title]');

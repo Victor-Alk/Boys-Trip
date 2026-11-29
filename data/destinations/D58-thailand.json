@@ -1,0 +1,2366 @@
+{
+  "id": "D58",
+  "slug": "thailand",
+  "version": "1.0.0",
+  "lastUpdated": "2026-11-28",
+  "country": "Thailand",
+  "region": "Bangkok, Pattaya, Khao Yai, Phimai, Khao Sok and Ko Lanta",
+  "continent": "Asia",
+  "title": "Thailand — Trans and Queer Culture, from Bangkok to the Andaman",
+  "subtitle": "Fifteen days that connect Thai trans and queer culture with Isan's Khmer temples, a Khao Yai camp and a night on Cheow Lan Lake",
+  "summary": "A 15-day route that puts Thai trans and queer culture at its start (Silom, Museum Siam, a trans-cast cabaret, Tiffany's Show in Pattaya), then goes to the national parks and Khmer temples of the northeast and the rainforest lake and island of the south. It avoids the Cambodian border, the deep south and the northern haze.",
+  "introduction": "The trip begins in Bangkok, in the Silom district where Pride marches, with a day at Museum Siam, the Bangkok Art and Culture Centre and a trans-cast cabaret at the riverfront. A bus to Pattaya brings the group to Tiffany's Show, the theatre of the Miss Tiffany's Universe pageant, and to a message to the trans-led Sisters Foundation. A rental car then covers a camp in Khao Yai and the Khmer sanctuary of Phimai. Two flights lead to Khao Sok, a night on a raft house on Cheow Lan Lake and three days on Ko Lanta before the night flight home.",
+  "exceptional": {
+    "vsOman": "Oman is empty land and camping in wadis; here the long days of driving are shorter and the interest is a living culture: a trans stage tradition, Khmer temples in a working town and a rainforest lake reached by longtail boat, in a humid country with food at every stop.",
+    "vsPackageTourism": "Package tours do Bangkok, Ayutthaya, Chiang Mai and Phuket and treat Pattaya as nightlife. This route goes to Pattaya for a theatre and a community organisation, camps in Khao Yai and sleeps in Isan and Khao Sok, away from the standard circuit.",
+    "vsPortfolio": "No other destination in the portfolio is built around contemporary trans and queer culture. In South-East Asia Vietnam (D12), Laos (D11) and the Philippines (D13) are nature and village routes; Thailand adds a cultural thread that the others lack, at the cost of more urban time and air pollution risk."
+  },
+  "coordinates": {
+    "lat": 13.7285,
+    "lng": 100.5312,
+    "label": "Silom, Bangkok"
+  },
+  "duration": {
+    "totalDays": 15,
+    "internationalTravelDays": 2,
+    "note": "Day 1 is the overnight flight to Bangkok; the return flight leaves late on day 14 and lands on day 15. Land days run from day 2 to day 14."
+  },
+  "recommendedTravelWindow": {
+    "preferredMonth": "February",
+    "window": "6–20 February 2027",
+    "rationale": "February is the cool dry season: Khao Yai nights are cool for camping, Andaman seas are calm and the northern burning haze has not peaked. March is hotter and burning haze worsens in the north, which this route avoids, but Bangkok and the northeast are hotter. The Miss Tiffany's Universe 2027 final has no announced date; recent finals were in March, so a March trip might catch it, but that is unverified."
+  },
+  "februarySuitability": {
+    "rating": "good",
+    "summary": "Dry and cool in the northeast, calm Andaman sea. Bangkok air is often moderate to poor in February (2026 saw orange readings and a return of smog on 26 February). Chinese New Year on 6 February raises demand."
+  },
+  "marchSuitability": {
+    "rating": "fair",
+    "summary": "Hotter everywhere, Khao Yai warm, and air quality in the north and northeast worsens into April; the south stays calm. A possible pageant final but no date is known."
+  },
+  "climate": {
+    "regionNote": "Bangkok is the reference (1991–2020 normals: February max about 33.5 C, March about 34.6 C). Khao Yai is cooler at altitude, the northeast hotter by day, the Andaman coast around 32–34 C by day. Only Bangkok figures were found; other temperatures are typical values, not verified.",
+    "february": {
+      "dayTempC": [
+        32,
+        34
+      ],
+      "nightTempC": [
+        23,
+        26
+      ],
+      "rainfall": "Bangkok about 18–20 mm; the Andaman coast is dry.",
+      "humidity": "Moderate to high.",
+      "notes": "Khao Yai nights are cooler (typical, not verified); Bangkok smog episodes."
+    },
+    "march": {
+      "dayTempC": [
+        33,
+        35
+      ],
+      "nightTempC": [
+        25,
+        27
+      ],
+      "rainfall": "Bangkok about 40–49 mm; first storms inland.",
+      "humidity": "Rising.",
+      "notes": "Heat and haze build; Ko Lanta still calm."
+    },
+    "snowAndMountainAccess": "Not relevant: no snow; Khao Yai roads are paved.",
+    "seaConditions": "Andaman Sea calm and clear in February and March; jellyfish are mostly May to October (FCDO).",
+    "airQuality": "Bangkok: moderate with orange readings in February 2026 and a smog return on 26 February; burning haze peaks in the north from late February to April and the Northeast also suffers. Khao Yai and the south were not measured. The Dutch advice warns of pollution December to March.",
+    "wildlifeSeasonality": "Khao Yai dry season concentrates wildlife near water; Cheow Lan Lake is good for dawn gibbon calls and hornbills.",
+    "holidaysAndFestivals": [
+      {
+        "name": "Chinese New Year",
+        "dates": "Saturday 6 February 2027",
+        "impact": "Bangkok's Chinatown (Yaowarat) is crowded; some Sino-Thai shops, including in Lanta Old Town, close; prices and flights rise."
+      },
+      {
+        "name": "Makha Bucha Day",
+        "dates": "Full moon in the third lunar month (date not verified for 2027)",
+        "impact": "Alcohol sales are banned on Buddhist holidays and some venues close."
+      },
+      {
+        "name": "Bangkok Pride and Chiang Mai Pride",
+        "dates": "Parades in late May (2026: Chiang Mai 24 May, Bangkok 31 May)",
+        "impact": "Outside the window; no Bangkok Pride event was found for February or March."
+      }
+    ],
+    "ramadan2027": "Expected around 8 February – 9 March 2027. Some Muslim-run eateries on Ko Lanta may close by day; the Muslim-majority deep south is outside the route.",
+    "lunarNewYear2027": "Saturday 6 February 2027: see Chinese New Year above.",
+    "tourismDemand": "High season on the Andaman coast and in Bangkok; Khao Yai is busy on weekends.",
+    "flightPriceSeasonality": "February is high season; Kayak lists September as the cheapest month. The 12-month average return fare was about 29,959 THB.",
+    "sourceIds": [
+      "S19",
+      "S20",
+      "S31",
+      "S25",
+      "S05"
+    ]
+  },
+  "geography": {
+    "tags": [
+      "tropical-rainforest",
+      "lakes",
+      "karst",
+      "islands",
+      "urban",
+      "rural-agricultural"
+    ],
+    "summary": "From the Chao Phraya delta through the Khao Yai forest and the Isan plateau to the Thai peninsula, where limestone karst, a flooded rainforest valley and an Andaman island close the route.",
+    "distinctive": "A day's travel separates a Pride avenue in a mega-city from gibbons in primary forest; a night on a raft house on Cheow Lan Lake is in a landscape of limestone towers.",
+    "landscapes": [
+      {
+        "name": "Khao Yai National Park",
+        "type": "tropical-rainforest",
+        "description": "Evergreen forest and grassland on the edge of the Korat plateau, with waterfalls and wild elephants."
+      },
+      {
+        "name": "Cheow Lan Lake",
+        "type": "lakes",
+        "description": "A reservoir in Khao Sok National Park among limestone towers, with floating raft houses."
+      },
+      {
+        "name": "Khao Sok rainforest",
+        "type": "karst",
+        "description": "Primary forest and karst on the Sok River."
+      },
+      {
+        "name": "Ko Lanta",
+        "type": "islands",
+        "description": "An Andaman island with a stilt-house old town and a national marine park."
+      }
+    ]
+  },
+  "culture": {
+    "tags": [
+      "contemporary-culture",
+      "buddhist-heritage",
+      "archaeology",
+      "street-food",
+      "museums",
+      "maritime-culture"
+    ],
+    "summary": "Trans and queer culture in Thailand through museums, art spaces, stage shows and community organisations, and the Khmer Buddhist heritage of Phimai, Isan food and Chao Leh sea-nomad culture on Ko Lanta."
+  },
+  "culturalHighlights": [
+    {
+      "name": "Trans stage traditions: Calypso Cabaret and Tiffany's Show",
+      "kind": "performance",
+      "description": "Two mainstream, ticketed theatre shows with trans casts, one in Bangkok and one in Pattaya. Tiffany's Show describes itself as the first open stage dedicated to trans performers and hosts the Miss Tiffany's Universe pageant, held since 1998. Performers are artists: go for the show, ask before photographing and respect the photo-fee arrangements.",
+      "immersive": false
+    },
+    {
+      "name": "Museum Siam and Bangkok's queer art spaces",
+      "kind": "museum",
+      "description": "Museum Siam staged Gender Illumination in 2018, a timeline of gender diversity from Ayutthaya to today; the Bangkok Art and Culture Centre has hosted large exhibitions of South-East Asian queer art. Their February 2027 programmes are unknown and must be checked.",
+      "immersive": false
+    },
+    {
+      "name": "Trans-led and LGBTQ+ organisations",
+      "kind": "community",
+      "description": "The Sisters Foundation in Pattaya is a trans-run health and support organisation; the Rainbow Sky Association of Thailand, the Thai Transgender Alliance and the Tangerine clinic work on health and rights. These are service providers, not attractions. Write first, ask whether a visit or donation is welcome and accept a refusal. Thailand's Marriage Equality Act took effect on 23 January 2025.",
+      "immersive": true
+    },
+    {
+      "name": "Understanding the word kathoey",
+      "kind": "language and history",
+      "description": "Kathoey is a Thai word long used for trans women and gender-diverse people. Some use it with pride, others find it offensive or dated. Use trans women in English and follow the terms people use for themselves.",
+      "immersive": false
+    },
+    {
+      "name": "Phimai",
+      "kind": "archaeological site",
+      "description": "A Khmer Buddhist sanctuary of the 11th–12th centuries in the middle of a town, reached far from the Cambodian border.",
+      "immersive": false
+    },
+    {
+      "name": "Lanta Old Town and Chao Leh culture",
+      "kind": "community",
+      "description": "Sino-Thai stilt houses and a Muslim and Chao Leh community; visit only community-run options and ask before photographing.",
+      "immersive": true
+    }
+  ],
+  "adventureHighlights": [
+    {
+      "name": "Camping in Khao Yai",
+      "description": "Two nights in tents at a park campsite with a ranger-guided walk; elephants can approach campsites, so follow ranger advice.",
+      "requires": [
+        "special-equipment",
+        "guide"
+      ]
+    },
+    {
+      "name": "Night on a raft house, Cheow Lan Lake",
+      "description": "A longtail boat, kayaks and a floating house among karst towers; swimming and kayaking in warm water.",
+      "requires": [
+        "weather-dependent"
+      ]
+    },
+    {
+      "name": "Left-hand-traffic self-drive in the northeast",
+      "description": "About 600 km with two licence holders and a 1968 IDP; daylight only.",
+      "requires": [
+        "driving-licence"
+      ]
+    }
+  ],
+  "signatureExperiences": [
+    {
+      "title": "Two trans-cast stage shows: Calypso Cabaret and Tiffany's Show",
+      "description": "An evening at Calypso Cabaret at the Asiatique riverfront in Bangkok, and an evening at Tiffany's Show in Pattaya, the home of the Miss Tiffany's Universe pageant.",
+      "whyDistinctive": "Trans performance is a visible, mainstream Thai tradition; attending a show with context from Museum Siam makes it cultural discovery, not nightlife.",
+      "location": "Bangkok (Asiatique) and Pattaya (Naklua)",
+      "howToOrganise": "Book both through the venues; stay in Naklua, not the late-night district; ask before taking photographs of performers.",
+      "costPerPersonEUR": 58,
+      "costNote": "Two tickets at about 30 euros each; Calypso price is an estimate.",
+      "requiresGuide": false,
+      "requiresPermit": false,
+      "imageId": "D58-09",
+      "sourceIds": [
+        "S08",
+        "S09",
+        "S10",
+        "S32"
+      ]
+    },
+    {
+      "title": "Queer Bangkok on foot: Silom, Museum Siam and BACC",
+      "description": "A day that links the Silom route of Bangkok Pride, Museum Siam, the Bangkok Art and Culture Centre and queer-owned cafes, with a written request to a trans-led or LGBTQ+ organisation.",
+      "whyDistinctive": "Contemporary queer culture sits next to a Hindu temple and Chinatown in the same district.",
+      "location": "Silom and the old city, Bangkok",
+      "howToOrganise": "Check the museum and BACC programmes in January; write to organisations; do not ask staff for a tour they do not offer.",
+      "costPerPersonEUR": 20,
+      "costNote": "Entry and an optional donation.",
+      "requiresGuide": false,
+      "requiresPermit": false,
+      "imageId": "D58-06",
+      "sourceIds": [
+        "S14",
+        "S16",
+        "S18"
+      ]
+    },
+    {
+      "title": "Camping and ranger-guided walks in Khao Yai",
+      "description": "Two nights in tents, Haew Suwat waterfall, a guided walk for gibbons and hornbills and a dusk drive.",
+      "whyDistinctive": "A UNESCO forest 3 hours from Pattaya in the cool season.",
+      "location": "Khao Yai National Park",
+      "howToOrganise": "Reserve campsites through the park system; rent tents; hire a ranger.",
+      "costPerPersonEUR": 45,
+      "costNote": "Entry, camping, share of guide.",
+      "requiresGuide": true,
+      "requiresPermit": false,
+      "imageId": "D58-02",
+      "sourceIds": [
+        "S21"
+      ]
+    },
+    {
+      "title": "Phimai, a Khmer sanctuary in a working town",
+      "description": "A visit to the sanctuary at opening time and a night in the town.",
+      "whyDistinctive": "A major Khmer temple that avoids the Cambodian border zone.",
+      "location": "Phimai, Nakhon Ratchasima",
+      "howToOrganise": "Drive from Khao Yai; hotel in town.",
+      "costPerPersonEUR": 6,
+      "costNote": "Entry 100–200 THB.",
+      "requiresGuide": false,
+      "requiresPermit": false,
+      "imageId": "D58-04",
+      "sourceIds": [
+        "S22"
+      ]
+    },
+    {
+      "title": "A night on a raft house on Cheow Lan Lake",
+      "description": "A two-day package from Khao Sok with a longtail boat, kayaks and a floating bungalow.",
+      "whyDistinctive": "A flooded rainforest valley among limestone towers.",
+      "location": "Cheow Lan Lake, Khao Sok",
+      "howToOrganise": "Book a package with an established operator; confirm meals and boats.",
+      "costPerPersonEUR": 170,
+      "costNote": "Estimate; one operator lists 11,500 THB.",
+      "requiresGuide": true,
+      "requiresPermit": false,
+      "imageId": "D58-01",
+      "sourceIds": [
+        "S27"
+      ]
+    }
+  ],
+  "travelStyle": {
+    "primary": "mixed",
+    "tags": [
+      "mixed",
+      "self-drive",
+      "camping",
+      "public-transport",
+      "boat",
+      "wildlife"
+    ],
+    "summary": "City days on foot and rail, a self-drive stretch with camping in the northeast, then flights and boats in the south."
+  },
+  "transport": {
+    "summary": "Rail, boats and a bus in Bangkok and to Pattaya, a rental car for the northeast, domestic flights and minivans for the south.",
+    "modes": [
+      {
+        "mode": "Bangkok rail, boat and bus",
+        "description": "Airport Rail Link, BTS, MRT, Chao Phraya boats and a bus to Pattaya."
+      },
+      {
+        "mode": "Rental car with two drivers",
+        "description": "Pattaya to Khon Kaen over days 5–9, left-hand traffic, daylight driving."
+      },
+      {
+        "mode": "Domestic flights",
+        "description": "Khon Kaen–Don Mueang, Don Mueang–Surat Thani and Krabi–Bangkok by low-cost carriers."
+      },
+      {
+        "mode": "Private minivan and ferries",
+        "description": "Surat Thani airport to Khao Sok, then Khao Sok to Ko Lanta and Lanta to Krabi airport."
+      }
+    ],
+    "carRental": "International and local firms operate in Pattaya and at Khon Kaen airport (not verified). Check that the contract allows a one-way drop-off, a second driver and the IDP. No quote was obtained. An overnight sleeper train was considered; no new sleeper fleet was confirmed on a relevant line, so it is not used.",
+    "sourceIds": [
+      "S03",
+      "S28"
+    ]
+  },
+  "drivingRequirements": {
+    "selfDriveFeasible": true,
+    "summary": "Feasible with the two licence holders over about 600 km in the northeast; traffic is left-hand and dense near towns.",
+    "internationalDrivingPermit": "A 1968-version International Driving Permit plus the home licence is required according to the FCDO; obtain it before leaving France.",
+    "licenceNotes": "Two of the four travellers hold car licences and share all the driving; no more than 4 hours a day.",
+    "motorcycleNotes": "No motorcycles or scooters for anyone without the legal licence; hire scooters are often unregistered and Thailand has very high motorcycle fatalities. Use songthaews, taxis, a driver or bicycles.",
+    "recommendedApproach": "Rent only for days 5–9, drive in daylight, never after alcohol, and use minivans and flights elsewhere.",
+    "sourceIds": [
+      "S03"
+    ]
+  },
+  "accommodation": {
+    "summary": "Guesthouses and mid-range hotels in cities, campsite tents in Khao Yai, a raft house on the lake and beach bungalows on Ko Lanta.",
+    "types": [
+      "Guesthouse",
+      "mid-range hotel",
+      "campsite",
+      "raft house",
+      "beach bungalow"
+    ]
+  },
+  "camping": {
+    "feasibility": "good",
+    "nights": 2,
+    "summary": "Two nights at Khao Yai campsites with rented tents; the park charges about 30 THB per person per night. Elephants can visit campsites; follow rangers."
+  },
+  "physicalDifficulty": {
+    "level": 2,
+    "label": "moderate",
+    "summary": "Easy to moderate walking, heat and humidity, long travel days on days 9 and 11."
+  },
+  "itinerary": {
+    "kind": "operational",
+    "summary": "Three days in Bangkok and Pattaya for the culture thread, a rental-car loop through Khao Yai, Phimai and Khon Kaen, flights to Khao Sok and Cheow Lan Lake, and three days on Ko Lanta before a Bangkok connection.",
+    "days": [
+      {
+        "day": 1,
+        "from": "Paris CDG",
+        "to": "Bangkok BKK",
+        "title": "Overnight flight to Bangkok",
+        "activities": [
+          "Depart Paris in the evening",
+          "Complete the Thailand Digital Arrival Card online"
+        ],
+        "transport": "Flight CDG–BKK",
+        "travelTime": "≈ 11 h 30 non-stop",
+        "distanceKm": null,
+        "accommodation": "On the flight",
+        "culturalHighlight": "",
+        "geographicalHighlight": "",
+        "practical": "Indicative dates Saturday 6 – Saturday 20 February 2027 (6 Feb is Chinese New Year, Bangkok Chinatown is busy).",
+        "flexible": false,
+        "stopIds": [
+          "s1"
+        ],
+        "imageIds": [],
+        "sourceIds": [
+          "S24",
+          "S25",
+          "S04"
+        ]
+      },
+      {
+        "day": 2,
+        "from": "Bangkok BKK",
+        "to": "Silom, Bangkok",
+        "title": "Arrival and the Silom neighbourhood",
+        "activities": [
+          "Airport Rail Link into town",
+          "Rest, then an evening walk through Silom and Chinatown",
+          "Street-food dinner"
+        ],
+        "transport": "Airport Rail Link, BTS",
+        "travelTime": "≈ 1 h",
+        "distanceKm": 30,
+        "accommodation": "Guesthouse or hotel, 2 twin rooms (night 1 of 2)",
+        "culturalHighlight": "The Sri Maha Mariamman temple and Silom's mix of faiths.",
+        "geographicalHighlight": "River city",
+        "practical": "Air quality in Bangkok is often moderate to poor in February; check PM2.5 and carry masks.",
+        "flexible": false,
+        "stopIds": [
+          "s1",
+          "s2"
+        ],
+        "imageIds": [
+          "D58-08"
+        ],
+        "sourceIds": [
+          "S19",
+          "S20"
+        ]
+      },
+      {
+        "day": 3,
+        "from": "Silom, Bangkok",
+        "to": "Bangkok",
+        "title": "Gender history, queer art and a trans-cast cabaret",
+        "activities": [
+          "Museum Siam and Wat Pho by river boat",
+          "Bangkok Art and Culture Centre: check its current exhibitions",
+          "Coffee at a queer-owned cafe in Silom",
+          "Evening at Calypso Cabaret, Asiatique"
+        ],
+        "transport": "River boat, BTS, free Asiatique shuttle boat",
+        "travelTime": "Short hops",
+        "distanceKm": 20,
+        "accommodation": "Same hotel (night 2 of 2)",
+        "culturalHighlight": "Museum Siam staged Gender Illumination in 2018; a trans-cast stage tradition in the evening.",
+        "geographicalHighlight": "",
+        "practical": "Book the show in advance; check the programme of the museum and BACC; no Bangkok Pride event is expected in February.",
+        "flexible": false,
+        "stopIds": [
+          "s2",
+          "s3",
+          "s4"
+        ],
+        "imageIds": [
+          "D58-12",
+          "D58-07",
+          "D58-09"
+        ],
+        "sourceIds": [
+          "S08",
+          "S09",
+          "S18"
+        ]
+      },
+      {
+        "day": 4,
+        "from": "Bangkok",
+        "to": "Pattaya (Naklua)",
+        "title": "Pattaya's trans-led community and Tiffany's Show",
+        "activities": [
+          "Bus from Ekkamai to Pattaya",
+          "Message the Sisters Foundation beforehand; a visit or a donation only if they agree",
+          "Sanctuary of Truth wooden temple in Naklua",
+          "Evening Tiffany's Show"
+        ],
+        "transport": "Bus",
+        "travelTime": "≈ 2 h 30",
+        "distanceKm": 150,
+        "accommodation": "Guesthouse in Naklua",
+        "culturalHighlight": "Tiffany's Show, venue of the Miss Tiffany's Universe pageant since 1998.",
+        "geographicalHighlight": "",
+        "practical": "Stay away from the Walking Street area; if the 2027 pageant final is announced inside the window, adjust this day.",
+        "flexible": false,
+        "stopIds": [
+          "s5"
+        ],
+        "imageIds": [],
+        "sourceIds": [
+          "S08",
+          "S10",
+          "S13"
+        ]
+      },
+      {
+        "day": 5,
+        "from": "Pattaya",
+        "to": "Khao Yai National Park",
+        "title": "Pick up the car and camp in Khao Yai",
+        "activities": [
+          "Collect a rental car in Pattaya (one-way to Khon Kaen)",
+          "Drive to Khao Yai",
+          "Pitch tents at a park campsite, dusk wildlife watch"
+        ],
+        "transport": "Rental car, two drivers, left-hand traffic",
+        "travelTime": "≈ 3 h 30",
+        "distanceKm": 220,
+        "accommodation": "Campsite (night 1 of 2)",
+        "culturalHighlight": "",
+        "geographicalHighlight": "Evergreen forest and grassland",
+        "practical": "Home licence plus a 1968 International Driving Permit; drive only in daylight.",
+        "flexible": false,
+        "stopIds": [
+          "s5",
+          "s6"
+        ],
+        "imageIds": [
+          "D58-03"
+        ],
+        "sourceIds": [
+          "S03",
+          "S21"
+        ]
+      },
+      {
+        "day": 6,
+        "from": "Khao Yai",
+        "to": "Khao Yai",
+        "title": "Haew Suwat and a ranger-guided forest day",
+        "activities": [
+          "Walk to Haew Suwat waterfall",
+          "Ranger-guided trail for gibbons and hornbills",
+          "Second night camping"
+        ],
+        "transport": "On foot, rental car",
+        "travelTime": "Short drives",
+        "distanceKm": 40,
+        "accommodation": "Campsite (night 2 of 2)",
+        "culturalHighlight": "",
+        "geographicalHighlight": "Waterfalls and primary forest",
+        "practical": "Keep a safe distance from elephants; stay on marked trails.",
+        "flexible": false,
+        "stopIds": [
+          "s6"
+        ],
+        "imageIds": [
+          "D58-02"
+        ],
+        "sourceIds": [
+          "S21"
+        ]
+      },
+      {
+        "day": 7,
+        "from": "Khao Yai",
+        "to": "Phimai",
+        "title": "To the Khmer sanctuary at Phimai",
+        "activities": [
+          "Drive via Pak Chong and Nakhon Ratchasima to Phimai",
+          "Late afternoon in Phimai Historical Park",
+          "Sai Ngam banyan grove at dusk"
+        ],
+        "transport": "Rental car",
+        "travelTime": "≈ 3 h",
+        "distanceKm": 190,
+        "accommodation": "Local guesthouse",
+        "culturalHighlight": "Khmer Buddhist sanctuary of the 11th–12th centuries.",
+        "geographicalHighlight": "",
+        "practical": "Phanom Rung is deliberately not included: it is about 30 km from the Cambodian border and Smartraveller advice for the border provinces is unclear.",
+        "flexible": false,
+        "stopIds": [
+          "s6",
+          "s7"
+        ],
+        "imageIds": [
+          "D58-04"
+        ],
+        "sourceIds": [
+          "S22",
+          "S29",
+          "S33"
+        ]
+      },
+      {
+        "day": 8,
+        "from": "Phimai",
+        "to": "Khon Kaen",
+        "title": "Phimai at opening time and on to Khon Kaen",
+        "activities": [
+          "Early visit to the sanctuary and museum",
+          "Drive to Khon Kaen",
+          "Isan food market evening"
+        ],
+        "transport": "Rental car",
+        "travelTime": "≈ 2 h 30",
+        "distanceKm": 185,
+        "accommodation": "Mid-range hotel",
+        "culturalHighlight": "",
+        "geographicalHighlight": "Isan plains",
+        "practical": "Return the car at Khon Kaen airport the next morning.",
+        "flexible": false,
+        "stopIds": [
+          "s7",
+          "s8"
+        ],
+        "imageIds": [
+          "D58-05"
+        ],
+        "sourceIds": [
+          "S22"
+        ]
+      },
+      {
+        "day": 9,
+        "from": "Khon Kaen",
+        "to": "Khao Sok",
+        "title": "Flights to the south and the rainforest",
+        "activities": [
+          "Return the car and fly Khon Kaen–Bangkok Don Mueang–Surat Thani",
+          "Minivan to Khao Sok",
+          "Jungle bungalow"
+        ],
+        "transport": "Two domestic flights, minivan",
+        "travelTime": "≈ 7–8 h door to door",
+        "distanceKm": 110,
+        "accommodation": "Jungle bungalow",
+        "culturalHighlight": "",
+        "geographicalHighlight": "Primary rainforest",
+        "practical": "A long travel day; leave a margin for delays at Don Mueang.",
+        "flexible": false,
+        "stopIds": [
+          "s8",
+          "s9",
+          "s10"
+        ],
+        "imageIds": [
+          "D58-11"
+        ],
+        "sourceIds": []
+      },
+      {
+        "day": 10,
+        "from": "Khao Sok",
+        "to": "Cheow Lan Lake",
+        "title": "A night on the lake",
+        "activities": [
+          "Morning jungle walk",
+          "Longtail boat to Cheow Lan",
+          "Kayak between the karst islands, night on a raft house"
+        ],
+        "transport": "Longtail boat",
+        "travelTime": "≈ 1 h",
+        "distanceKm": 15,
+        "accommodation": "Floating raft house",
+        "culturalHighlight": "",
+        "geographicalHighlight": "Karst lake",
+        "practical": "Package includes meals; no mobile signal on parts of the lake.",
+        "flexible": false,
+        "stopIds": [
+          "s10",
+          "s11"
+        ],
+        "imageIds": [
+          "D58-01"
+        ],
+        "sourceIds": [
+          "S27"
+        ]
+      },
+      {
+        "day": 11,
+        "from": "Cheow Lan Lake",
+        "to": "Ko Lanta",
+        "title": "Dawn on the lake and the road to the Andaman coast",
+        "activities": [
+          "Dawn wildlife watch",
+          "Boat back, minivan to Ko Lanta through Krabi province with ferries",
+          "Evening in Lanta Old Town"
+        ],
+        "transport": "Boat, private minivan, ferries",
+        "travelTime": "≈ 6–7 h",
+        "distanceKm": 235,
+        "accommodation": "Beach bungalow or guesthouse (night 1 of 3)",
+        "culturalHighlight": "Sino-Thai stilt houses of Lanta Old Town.",
+        "geographicalHighlight": "",
+        "practical": "Long road day; some Muslim-run eateries may close by day during Ramadan (8 Feb – 9 Mar).",
+        "flexible": false,
+        "stopIds": [
+          "s11",
+          "s12"
+        ],
+        "imageIds": [
+          "D58-10"
+        ],
+        "sourceIds": [
+          "S28"
+        ]
+      },
+      {
+        "day": 12,
+        "from": "Ko Lanta",
+        "to": "Ko Lanta",
+        "title": "Old Town and Mu Ko Lanta National Park",
+        "activities": [
+          "Walk Lanta Old Town",
+          "Mu Ko Lanta National Park lighthouse and beach",
+          "Seafood dinner"
+        ],
+        "transport": "Rented bicycle or songthaew; no scooters",
+        "travelTime": "Short",
+        "distanceKm": 30,
+        "accommodation": "Same bungalow (night 2 of 3)",
+        "culturalHighlight": "Chao Leh sea-nomad heritage: visit only community-run options and ask before photographing.",
+        "geographicalHighlight": "",
+        "practical": "Riding a scooter without the legal licence is not allowed; use a driver or a songthaew.",
+        "flexible": false,
+        "stopIds": [
+          "s12"
+        ],
+        "imageIds": [
+          "D58-10"
+        ],
+        "sourceIds": [
+          "S03"
+        ]
+      },
+      {
+        "day": 13,
+        "from": "Ko Lanta",
+        "to": "Ko Lanta",
+        "title": "Flexible day: snorkelling boat or rest",
+        "activities": [
+          "Day boat to the islands of the Mu Ko Lanta archipelago if the sea is calm",
+          "Otherwise rest, or visit the Chao Leh village with a local guide",
+          "Pack"
+        ],
+        "transport": "Boat, songthaew",
+        "travelTime": "Variable",
+        "distanceKm": null,
+        "accommodation": "Same bungalow (night 3 of 3)",
+        "culturalHighlight": "",
+        "geographicalHighlight": "Marine park",
+        "practical": "Buffer day for rough seas, ferry timetable changes and travel delays.",
+        "flexible": true,
+        "stopIds": [
+          "s12"
+        ],
+        "imageIds": [],
+        "sourceIds": []
+      },
+      {
+        "day": 14,
+        "from": "Ko Lanta",
+        "to": "Bangkok BKK",
+        "title": "Back to Bangkok for a last evening",
+        "activities": [
+          "Ferry and minivan to Krabi airport",
+          "Flight to Bangkok",
+          "Dinner in Silom or Chinatown before the night flight"
+        ],
+        "transport": "Minivan, flight KBV–BKK, night flight to Paris",
+        "travelTime": "≈ 4 h plus the flight",
+        "distanceKm": 75,
+        "accommodation": "Night flight",
+        "culturalHighlight": "A final evening in Silom.",
+        "geographicalHighlight": "",
+        "practical": "Book the flight to Bangkok at least 5 hours before the night departure.",
+        "flexible": false,
+        "stopIds": [
+          "s12",
+          "s13",
+          "s1",
+          "s2"
+        ],
+        "imageIds": [],
+        "sourceIds": [
+          "S28"
+        ]
+      },
+      {
+        "day": 15,
+        "from": "Bangkok BKK",
+        "to": "Paris CDG",
+        "title": "Arrival in Paris",
+        "activities": [
+          "Arrive Paris in the morning"
+        ],
+        "transport": "Flight BKK–CDG",
+        "travelTime": "≈ 12 h",
+        "distanceKm": null,
+        "accommodation": "Home",
+        "culturalHighlight": "",
+        "geographicalHighlight": "",
+        "practical": "Return flight leaves late on day 14 and lands in Paris on day 15.",
+        "flexible": false,
+        "stopIds": [
+          "s1"
+        ],
+        "imageIds": [],
+        "sourceIds": [
+          "S24"
+        ]
+      }
+    ],
+    "overview": []
+  },
+  "route": {
+    "stops": [
+      {
+        "id": "s1",
+        "name": "Suvarnabhumi Airport (BKK), Bangkok",
+        "lat": 13.69,
+        "lng": 100.7501,
+        "kind": "airport",
+        "days": [
+          2,
+          14
+        ],
+        "description": "International arrival and departure airport; the group arrives on day 2 and returns on the night of day 14.",
+        "activities": [
+          "Digital Arrival Card before landing",
+          "Airport Rail Link to the city"
+        ],
+        "culturalImportance": "",
+        "geography": "",
+        "transport": "Air France, Thai and other carriers CDG–BKK; Airport Rail Link",
+        "accommodation": "",
+        "estimatedCostEUR": null,
+        "costNote": "",
+        "imageIds": []
+      },
+      {
+        "id": "s2",
+        "name": "Silom and the old city, Bangkok",
+        "lat": 13.7285,
+        "lng": 100.5312,
+        "kind": "city",
+        "days": [
+          2,
+          3,
+          14
+        ],
+        "description": "Business and temple district on the route of Bangkok Pride, with queer-owned cafes, galleries and the Sri Maha Mariamman Hindu temple. Base for three nights in the city.",
+        "activities": [
+          "Walk Silom and Chinatown",
+          "Visit queer-owned cafes and galleries",
+          "Dinner at markets"
+        ],
+        "culturalImportance": "Bangkok's contemporary queer and trans culture sits inside an old multi-faith neighbourhood.",
+        "geography": "River city on the Chao Phraya",
+        "transport": "BTS Skytrain, MRT, Chao Phraya boats, taxis",
+        "accommodation": "Guesthouse or mid-range hotel, two twin rooms",
+        "estimatedCostEUR": null,
+        "costNote": "",
+        "imageIds": [
+          "D58-08",
+          "D58-06"
+        ]
+      },
+      {
+        "id": "s3",
+        "name": "Museum Siam and Wat Pho, Tha Tien",
+        "lat": 13.744,
+        "lng": 100.4939,
+        "kind": "historic-site",
+        "days": [
+          3
+        ],
+        "description": "Old-city museum that staged the 2018 exhibition Gender Illumination; the permanent display on Thai identity is the context for the culture thread. The current programme must be checked.",
+        "activities": [
+          "Museum Siam",
+          "Wat Pho",
+          "Chao Phraya ferry"
+        ],
+        "culturalImportance": "Thai history of gender diversity from Ayutthaya to today.",
+        "geography": "",
+        "transport": "Chao Phraya Express Boat to Tha Tien",
+        "accommodation": "",
+        "estimatedCostEUR": 8,
+        "costNote": "Entry estimate",
+        "imageIds": [
+          "D58-12"
+        ]
+      },
+      {
+        "id": "s4",
+        "name": "Bangkok Art and Culture Centre and Calypso Cabaret (Asiatique)",
+        "lat": 13.7468,
+        "lng": 100.5303,
+        "kind": "city",
+        "days": [
+          3
+        ],
+        "description": "Art centre in Siam that has hosted large queer-art shows, then the evening trans-cast cabaret at the Asiatique riverfront (about 13.704 N, 100.503 E).",
+        "activities": [
+          "Exhibition check at BACC",
+          "Calypso Cabaret show"
+        ],
+        "culturalImportance": "A mainstream stage tradition performed by trans women.",
+        "geography": "",
+        "transport": "BTS to Saphan Taksin, free Asiatique shuttle boat",
+        "accommodation": "",
+        "estimatedCostEUR": 25,
+        "costNote": "Show ticket estimate; price not verified",
+        "imageIds": [
+          "D58-07",
+          "D58-09"
+        ]
+      },
+      {
+        "id": "s5",
+        "name": "Pattaya (Naklua) and Tiffany's Show",
+        "lat": 12.949,
+        "lng": 100.8876,
+        "kind": "city",
+        "days": [
+          4
+        ],
+        "description": "Resort city 150 km from Bangkok. The group stays in the quieter Naklua district, visits the Sisters Foundation if they accept a visit, and sees Tiffany's Show, the theatre of the Miss Tiffany's Universe pageant.",
+        "activities": [
+          "Contact a trans-led organisation",
+          "Sanctuary of Truth in Naklua",
+          "Tiffany's Show"
+        ],
+        "culturalImportance": "Home of the oldest trans pageant in Thailand.",
+        "geography": "",
+        "transport": "Bus from Ekkamai, about 2 h to 2 h 30",
+        "accommodation": "Guesthouse in Naklua",
+        "estimatedCostEUR": 30,
+        "costNote": "Admission-only ticket reported around 1,060 THB",
+        "imageIds": []
+      },
+      {
+        "id": "s6",
+        "name": "Khao Yai National Park",
+        "lat": 14.4393,
+        "lng": 101.3722,
+        "kind": "national-park",
+        "days": [
+          5,
+          6
+        ],
+        "description": "UNESCO forest complex with grassland, waterfalls and wild elephants, gibbons and hornbills. Two nights camping.",
+        "activities": [
+          "Haew Suwat waterfall",
+          "Guided forest walk",
+          "Dusk wildlife drive"
+        ],
+        "culturalImportance": "",
+        "geography": "Evergreen forest and grassland at about 700–1,300 m",
+        "transport": "Rental car",
+        "accommodation": "Campsite",
+        "estimatedCostEUR": 14,
+        "costNote": "Entry and camping",
+        "imageIds": [
+          "D58-02",
+          "D58-03"
+        ]
+      },
+      {
+        "id": "s7",
+        "name": "Phimai Historical Park",
+        "lat": 15.2206,
+        "lng": 102.4939,
+        "kind": "archaeological-site",
+        "days": [
+          7
+        ],
+        "description": "Khmer Buddhist sanctuary of the 11th–12th centuries in the middle of a small Isan town, more than 100 km from the Cambodian border.",
+        "activities": [
+          "Sanctuary at opening",
+          "Phimai National Museum",
+          "Sai Ngam banyan grove"
+        ],
+        "culturalImportance": "Khmer Buddhist heritage in Thailand.",
+        "geography": "",
+        "transport": "Car from Khao Yai, about 3 h",
+        "accommodation": "Local guesthouse",
+        "estimatedCostEUR": 6,
+        "costNote": "",
+        "imageIds": [
+          "D58-04",
+          "D58-05"
+        ]
+      },
+      {
+        "id": "s8",
+        "name": "Khon Kaen",
+        "lat": 16.4419,
+        "lng": 102.836,
+        "kind": "city",
+        "days": [
+          8,
+          9
+        ],
+        "description": "Isan regional city with a lake, markets and Isan food; the car is returned at the airport.",
+        "activities": [
+          "Evening food market",
+          "Bueng Kaen Nakhon lake"
+        ],
+        "culturalImportance": "Isan food and weaving culture.",
+        "geography": "",
+        "transport": "Car from Phimai, about 2 h 30",
+        "accommodation": "Mid-range hotel",
+        "estimatedCostEUR": null,
+        "costNote": "",
+        "imageIds": []
+      },
+      {
+        "id": "s9",
+        "name": "Surat Thani Airport (URT)",
+        "lat": 9.1332,
+        "lng": 99.1361,
+        "kind": "airport",
+        "days": [
+          9
+        ],
+        "description": "Domestic arrival airport for the south, via Don Mueang; minivan to Khao Sok about 2 hours.",
+        "activities": [
+          "Minivan to Khao Sok"
+        ],
+        "culturalImportance": "",
+        "geography": "",
+        "transport": "Flights KKC–DMK–URT",
+        "accommodation": "",
+        "estimatedCostEUR": null,
+        "costNote": "",
+        "imageIds": []
+      },
+      {
+        "id": "s10",
+        "name": "Khao Sok National Park",
+        "lat": 8.91,
+        "lng": 98.53,
+        "kind": "national-park",
+        "days": [
+          9,
+          10
+        ],
+        "description": "Rainforest older than the Amazon by some accounts (not verified), limestone peaks and the Sok River; jungle bungalow night.",
+        "activities": [
+          "Jungle walk",
+          "River canoe"
+        ],
+        "culturalImportance": "",
+        "geography": "Primary rainforest and karst",
+        "transport": "",
+        "accommodation": "Jungle bungalow",
+        "estimatedCostEUR": 8,
+        "costNote": "Park entry estimate",
+        "imageIds": [
+          "D58-11"
+        ]
+      },
+      {
+        "id": "s11",
+        "name": "Cheow Lan Lake",
+        "lat": 8.954,
+        "lng": 98.6101,
+        "kind": "natural-site",
+        "days": [
+          10,
+          11
+        ],
+        "description": "Reservoir among karst towers with floating raft houses; one night on the water.",
+        "activities": [
+          "Longtail boat",
+          "Kayak",
+          "Dawn wildlife watch"
+        ],
+        "culturalImportance": "",
+        "geography": "Flooded valley with limestone islands",
+        "transport": "Longtail boat from the dam pier",
+        "accommodation": "Floating raft house",
+        "estimatedCostEUR": 170,
+        "costNote": "Package estimate incl. meals and boat",
+        "imageIds": [
+          "D58-01"
+        ]
+      },
+      {
+        "id": "s12",
+        "name": "Lanta Old Town, Ko Lanta Yai",
+        "lat": 7.531,
+        "lng": 99.0943,
+        "kind": "town",
+        "days": [
+          11,
+          12,
+          13
+        ],
+        "description": "Sino-Thai stilt-house fishing port on the Andaman coast with a Muslim and Chao Leh community and the Mu Ko Lanta National Park.",
+        "activities": [
+          "Old Town walk",
+          "Day boat to the Mu Ko Lanta islands",
+          "Beach and sunset"
+        ],
+        "culturalImportance": "Sea-nomad (Chao Leh) heritage and Sino-Thai merchant history.",
+        "geography": "",
+        "transport": "Minivan and ferries from Khao Sok, about 5–6 h",
+        "accommodation": "Beach bungalow or guesthouse",
+        "estimatedCostEUR": null,
+        "costNote": "",
+        "imageIds": [
+          "D58-10"
+        ]
+      },
+      {
+        "id": "s13",
+        "name": "Krabi Airport (KBV)",
+        "lat": 8.0964,
+        "lng": 98.9851,
+        "kind": "airport",
+        "days": [
+          14
+        ],
+        "description": "Departure airport for the flight to Bangkok on day 14; the foot-passenger ferry or minivan from Lanta takes about 2 hours.",
+        "activities": [
+          "Flight to Bangkok"
+        ],
+        "culturalImportance": "",
+        "geography": "",
+        "transport": "Flight KBV–BKK, about 1 h 30",
+        "accommodation": "",
+        "estimatedCostEUR": null,
+        "costNote": "",
+        "imageIds": []
+      }
+    ],
+    "legs": [
+      {
+        "from": "s1",
+        "to": "s2",
+        "mode": "rail",
+        "geometry": "schematic",
+        "durationText": "≈ 45 min Airport Rail Link plus metro",
+        "distanceKm": 30
+      },
+      {
+        "from": "s2",
+        "to": "s3",
+        "mode": "boat",
+        "geometry": "schematic",
+        "durationText": "≈ 30 min by river boat",
+        "distanceKm": 6
+      },
+      {
+        "from": "s3",
+        "to": "s4",
+        "mode": "rail",
+        "geometry": "schematic",
+        "durationText": "≈ 30–50 min by boat and BTS",
+        "distanceKm": 9
+      },
+      {
+        "from": "s4",
+        "to": "s5",
+        "mode": "bus",
+        "geometry": "schematic",
+        "durationText": "≈ 2 h to 2 h 30",
+        "distanceKm": 150
+      },
+      {
+        "from": "s5",
+        "to": "s6",
+        "mode": "drive",
+        "geometry": "schematic",
+        "durationText": "≈ 3 h 30 (estimate)",
+        "distanceKm": 220
+      },
+      {
+        "from": "s6",
+        "to": "s7",
+        "mode": "drive",
+        "geometry": "schematic",
+        "durationText": "≈ 3 h (estimate)",
+        "distanceKm": 190
+      },
+      {
+        "from": "s7",
+        "to": "s8",
+        "mode": "drive",
+        "geometry": "schematic",
+        "durationText": "≈ 2 h 30 (estimate)",
+        "distanceKm": 185
+      },
+      {
+        "from": "s8",
+        "to": "s9",
+        "mode": "flight",
+        "geometry": "schematic",
+        "durationText": "≈ 5–6 h door to door via Don Mueang (two flights)",
+        "distanceKm": null
+      },
+      {
+        "from": "s9",
+        "to": "s10",
+        "mode": "hired-driver",
+        "geometry": "schematic",
+        "durationText": "≈ 2 h",
+        "distanceKm": 110
+      },
+      {
+        "from": "s10",
+        "to": "s11",
+        "mode": "boat",
+        "geometry": "schematic",
+        "durationText": "≈ 1 h longtail from the dam pier",
+        "distanceKm": 15
+      },
+      {
+        "from": "s11",
+        "to": "s12",
+        "mode": "hired-driver",
+        "geometry": "schematic",
+        "durationText": "≈ 5–6 h with ferries (estimate)",
+        "distanceKm": 220
+      },
+      {
+        "from": "s12",
+        "to": "s13",
+        "mode": "hired-driver",
+        "geometry": "schematic",
+        "durationText": "≈ 2 h to 2 h 30 with ferry",
+        "distanceKm": 75
+      },
+      {
+        "from": "s13",
+        "to": "s1",
+        "mode": "flight",
+        "geometry": "schematic",
+        "durationText": "≈ 1 h 30",
+        "distanceKm": null
+      }
+    ],
+    "routingNote": "Connections are schematic, not road geometry. Pattaya, Asiatique, Khao Sok and the lake coordinates are approximate (OpenStreetMap search); distances are estimates."
+  },
+  "budget": {
+    "currency": "EUR",
+    "groupSize": 4,
+    "priceDate": "2026-11-28",
+    "flights": {
+      "methodology": "Reference departure Paris CDG; return economy fare per person for February 2027. Domestic flights are separate lines.",
+      "referenceDeparture": {
+        "name": "Paris Charles de Gaulle",
+        "iata": "CDG"
+      },
+      "arrival": {
+        "name": "Suvarnabhumi Airport, Bangkok",
+        "iata": "BKK"
+      },
+      "returnFrom": {
+        "name": "Suvarnabhumi Airport, Bangkok",
+        "iata": "BKK"
+      },
+      "routing": "return",
+      "indicativeDates": "Saturday 6 – Saturday 20 February 2027 (outbound overnight, home on day 15)",
+      "airlinesOrSource": "Non-stop and one-stop options on Air France, Thai and Gulf or European carriers; aggregator snapshots only.",
+      "connections": "Non-stop or one stop",
+      "journeyTime": "≈ 11 h 30 outbound non-stop, ≈ 12 h return",
+      "baggage": "One checked bag normally included on long-haul economy (to confirm at booking).",
+      "perPersonEUR": {
+        "economical": 640,
+        "realistic": 780,
+        "comfortable": 1050
+      },
+      "confidence": "representative",
+      "checkedAt": "2026-11-28",
+      "priceNote": "Snapshots: from about 584 EUR (Lufthansa), Kayak Thailand 25,217–36,639 THB with a 12-month average of 29,959 THB (about 800 EUR at 0.0267). February is high season, so the realistic figure sits near the average. Not a live quote.",
+      "alternatives": [
+        {
+          "airport": {
+            "name": "Brussels Airport",
+            "iata": "BRU"
+          },
+          "realisticPerPersonEUR": 760,
+          "confidence": "estimate",
+          "note": "Not priced; one aggregator lists fares from about 594 EUR."
+        },
+        {
+          "airport": {
+            "name": "Amsterdam Schiphol",
+            "iata": "AMS"
+          },
+          "realisticPerPersonEUR": 790,
+          "confidence": "estimate",
+          "note": "Not priced."
+        }
+      ],
+      "sourceIds": [
+        "S24",
+        "S25",
+        "S26"
+      ]
+    },
+    "lines": [
+      {
+        "id": "b1",
+        "category": "baggage",
+        "label": "Checked bag on three low-cost domestic flights",
+        "sharing": "individual",
+        "basis": "per-person",
+        "unit": "bag per flight",
+        "quantity": 3,
+        "unitCostEUR": {
+          "economical": 7,
+          "realistic": 10,
+          "comfortable": 15
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Planning estimate; low-cost carriers charge for bags.",
+        "sourceIds": []
+      },
+      {
+        "id": "b2",
+        "category": "domestic-flights",
+        "label": "Khon Kaen–Don Mueang, Don Mueang–Surat Thani and Krabi–Bangkok",
+        "sharing": "individual",
+        "basis": "per-person",
+        "unit": "one-way flight",
+        "quantity": 3,
+        "unitCostEUR": {
+          "economical": 28,
+          "realistic": 40,
+          "comfortable": 65
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "No fare was quoted for February 2027; planning estimate for low-cost carriers.",
+        "sourceIds": []
+      },
+      {
+        "id": "b3",
+        "category": "vehicle-rental",
+        "label": "SUV or people-carrier for four adults and bags, Pattaya to Khon Kaen",
+        "sharing": "shared",
+        "basis": "per-day",
+        "unit": "day",
+        "quantity": 5,
+        "unitCostEUR": {
+          "economical": 38,
+          "realistic": 50,
+          "comfortable": 75
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "No quotation seen; mid-size SUV for the realistic case.",
+        "sourceIds": []
+      },
+      {
+        "id": "b4",
+        "category": "vehicle-rental",
+        "label": "One-way drop-off fee Pattaya to Khon Kaen",
+        "sharing": "shared",
+        "basis": "per-vehicle",
+        "unit": "fee",
+        "quantity": 1,
+        "unitCostEUR": {
+          "economical": 60,
+          "realistic": 90,
+          "comfortable": 130
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Typical one-way supplement; not quoted.",
+        "sourceIds": []
+      },
+      {
+        "id": "b5",
+        "category": "vehicle-insurance",
+        "label": "Collision waiver and second-driver cover",
+        "sharing": "shared",
+        "basis": "per-day",
+        "unit": "day",
+        "quantity": 5,
+        "unitCostEUR": {
+          "economical": 8,
+          "realistic": 12,
+          "comfortable": 20
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Not quoted.",
+        "sourceIds": []
+      },
+      {
+        "id": "b6",
+        "category": "fuel",
+        "label": "Fuel for about 700 km at 9 L per 100 km",
+        "sharing": "shared",
+        "basis": "per-group",
+        "unit": "litre",
+        "quantity": 65,
+        "unitCostEUR": {
+          "economical": 0.95,
+          "realistic": 1.0,
+          "comfortable": 1.1
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Petrol price per litre not verified.",
+        "sourceIds": []
+      },
+      {
+        "id": "b7",
+        "category": "tolls-parking",
+        "label": "Motorway tolls and parking",
+        "sharing": "shared",
+        "basis": "per-group",
+        "unit": "trip",
+        "quantity": 1,
+        "unitCostEUR": {
+          "economical": 8,
+          "realistic": 12,
+          "comfortable": 20
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Planning estimate.",
+        "sourceIds": []
+      },
+      {
+        "id": "b8",
+        "category": "public-transport",
+        "label": "Bangkok rail, boats, Bangkok–Pattaya bus",
+        "sharing": "individual",
+        "basis": "per-person",
+        "unit": "set",
+        "quantity": 1,
+        "unitCostEUR": {
+          "economical": 20,
+          "realistic": 30,
+          "comfortable": 45
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Planning estimate.",
+        "sourceIds": []
+      },
+      {
+        "id": "b9",
+        "category": "private-drivers",
+        "label": "Minivans: Surat Thani airport to Khao Sok, Khao Sok to Lanta, Lanta to Krabi airport",
+        "sharing": "shared",
+        "basis": "per-vehicle",
+        "unit": "trip",
+        "quantity": 3,
+        "unitCostEUR": {
+          "economical": 55,
+          "realistic": 80,
+          "comfortable": 110
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Planning estimate; ferries partly foot-passenger only (S28).",
+        "sourceIds": []
+      },
+      {
+        "id": "b10",
+        "category": "accommodation",
+        "label": "Bangkok and Pattaya, 3 nights, 2 twin rooms",
+        "sharing": "shared",
+        "basis": "per-room",
+        "unit": "room-night",
+        "quantity": 6,
+        "unitCostEUR": {
+          "economical": 22,
+          "realistic": 38,
+          "comfortable": 85
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Planning estimate; no quotes.",
+        "sourceIds": []
+      },
+      {
+        "id": "b11",
+        "category": "accommodation",
+        "label": "Phimai and Khon Kaen, 2 nights, 2 twin rooms",
+        "sharing": "shared",
+        "basis": "per-room",
+        "unit": "room-night",
+        "quantity": 4,
+        "unitCostEUR": {
+          "economical": 16,
+          "realistic": 26,
+          "comfortable": 50
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Planning estimate; no quotes.",
+        "sourceIds": []
+      },
+      {
+        "id": "b12",
+        "category": "accommodation",
+        "label": "Khao Sok and Ko Lanta, 4 nights, 2 twin rooms",
+        "sharing": "shared",
+        "basis": "per-room",
+        "unit": "room-night",
+        "quantity": 8,
+        "unitCostEUR": {
+          "economical": 24,
+          "realistic": 40,
+          "comfortable": 85
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Planning estimate; Lanta is cheaper than Phuket, no quotes.",
+        "sourceIds": []
+      },
+      {
+        "id": "b13",
+        "category": "campsite-fees",
+        "label": "Khao Yai campsite, 2 nights",
+        "sharing": "individual",
+        "basis": "per-person",
+        "unit": "night",
+        "quantity": 2,
+        "unitCostEUR": {
+          "economical": 0.8,
+          "realistic": 0.8,
+          "comfortable": 0.8
+        },
+        "status": "applicable",
+        "confidence": "representative",
+        "note": "About 30 THB per person per night on the park page.",
+        "sourceIds": [
+          "S21",
+          "S26"
+        ]
+      },
+      {
+        "id": "b14",
+        "category": "camping-equipment",
+        "label": "Tent and mat rental, 2 tents for 2 nights",
+        "sharing": "shared",
+        "basis": "per-group",
+        "unit": "tent-night",
+        "quantity": 4,
+        "unitCostEUR": {
+          "economical": 6,
+          "realistic": 8,
+          "comfortable": 10
+        },
+        "status": "applicable",
+        "confidence": "representative",
+        "note": "Three-person tent from 225 THB per night on the park page; mats are an estimate.",
+        "sourceIds": [
+          "S21",
+          "S26"
+        ]
+      },
+      {
+        "id": "b15",
+        "category": "food",
+        "label": "Meals: street food, markets and restaurants",
+        "sharing": "individual",
+        "basis": "per-day",
+        "unit": "day",
+        "quantity": 13,
+        "unitCostEUR": {
+          "economical": 11,
+          "realistic": 17,
+          "comfortable": 32
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Planning estimate for days 2 to 14.",
+        "sourceIds": []
+      },
+      {
+        "id": "b16",
+        "category": "drinking-water",
+        "label": "Bottled water",
+        "sharing": "individual",
+        "basis": "per-day",
+        "unit": "day",
+        "quantity": 13,
+        "unitCostEUR": {
+          "economical": 1,
+          "realistic": 1.5,
+          "comfortable": 2
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Planning estimate.",
+        "sourceIds": []
+      },
+      {
+        "id": "b17",
+        "category": "entrance-fees",
+        "label": "Park and museum entries (Khao Yai, Phimai, Khao Sok, Museum Siam, Wat Pho, Mu Ko Lanta)",
+        "sharing": "individual",
+        "basis": "per-person",
+        "unit": "set",
+        "quantity": 1,
+        "unitCostEUR": {
+          "economical": 30,
+          "realistic": 45,
+          "comfortable": 60
+        },
+        "status": "applicable",
+        "confidence": "representative",
+        "note": "Foreigner fees vary between sources (Khao Yai 400 or 600 THB, Phimai 100 or 200 THB); others unverified.",
+        "sourceIds": [
+          "S21",
+          "S22",
+          "S26"
+        ]
+      },
+      {
+        "id": "b18",
+        "category": "activities",
+        "label": "Two stage shows: Calypso Cabaret and Tiffany's Show",
+        "sharing": "individual",
+        "basis": "per-activity",
+        "unit": "ticket",
+        "quantity": 2,
+        "unitCostEUR": {
+          "economical": 24,
+          "realistic": 30,
+          "comfortable": 55
+        },
+        "status": "applicable",
+        "confidence": "representative",
+        "note": "Tiffany's reseller listing about 1,060 THB admission only; Calypso price not seen.",
+        "sourceIds": [
+          "S32",
+          "S26"
+        ]
+      },
+      {
+        "id": "b19",
+        "category": "activities",
+        "label": "Cheow Lan Lake two-day raft-house package from Khao Sok",
+        "sharing": "individual",
+        "basis": "per-activity",
+        "unit": "package",
+        "quantity": 1,
+        "unitCostEUR": {
+          "economical": 120,
+          "realistic": 170,
+          "comfortable": 290
+        },
+        "status": "applicable",
+        "confidence": "representative",
+        "note": "Packages seen from about 240 USD; one operator lists 11,500 THB.",
+        "sourceIds": [
+          "S27"
+        ]
+      },
+      {
+        "id": "b20",
+        "category": "activities",
+        "label": "Day boat to the Mu Ko Lanta islands",
+        "sharing": "individual",
+        "basis": "per-activity",
+        "unit": "trip",
+        "quantity": 1,
+        "unitCostEUR": {
+          "economical": 30,
+          "realistic": 40,
+          "comfortable": 75
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Not quoted.",
+        "sourceIds": []
+      },
+      {
+        "id": "b21",
+        "category": "activities",
+        "label": "Optional donation to a trans-led organisation",
+        "sharing": "individual",
+        "basis": "per-person",
+        "unit": "donation",
+        "quantity": 1,
+        "unitCostEUR": {
+          "economical": 10,
+          "realistic": 20,
+          "comfortable": 40
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Voluntary; only if the organisation accepts it.",
+        "sourceIds": []
+      },
+      {
+        "id": "b22",
+        "category": "guides",
+        "label": "Ranger-guided walk and wildlife drive in Khao Yai",
+        "sharing": "shared",
+        "basis": "per-activity",
+        "unit": "activity",
+        "quantity": 2,
+        "unitCostEUR": {
+          "economical": 15,
+          "realistic": 25,
+          "comfortable": 50
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Not quoted.",
+        "sourceIds": []
+      },
+      {
+        "id": "b23",
+        "category": "visas",
+        "label": "Visa: none for French citizens for up to 30 days; the Digital Arrival Card is free",
+        "sharing": "individual",
+        "basis": "per-person",
+        "unit": "visa",
+        "quantity": 0,
+        "unitCostEUR": {
+          "economical": 0,
+          "realistic": 0,
+          "comfortable": 0
+        },
+        "status": "not-applicable",
+        "confidence": "representative",
+        "note": "Not applicable.",
+        "sourceIds": [
+          "S23",
+          "S04"
+        ]
+      },
+      {
+        "id": "b24",
+        "category": "permits",
+        "label": "No separate permits; park fees are in entrance fees",
+        "sharing": "individual",
+        "basis": "per-person",
+        "unit": "permit",
+        "quantity": 0,
+        "unitCostEUR": {
+          "economical": 0,
+          "realistic": 0,
+          "comfortable": 0
+        },
+        "status": "not-applicable",
+        "confidence": "estimate",
+        "note": "Not applicable.",
+        "sourceIds": []
+      },
+      {
+        "id": "b25",
+        "category": "travel-insurance",
+        "label": "Travel insurance with scooter and activity exclusions checked",
+        "sharing": "individual",
+        "basis": "per-person",
+        "unit": "policy",
+        "quantity": 1,
+        "unitCostEUR": {
+          "economical": 55,
+          "realistic": 80,
+          "comfortable": 120
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Planning estimate.",
+        "sourceIds": []
+      }
+    ],
+    "contingencyPercent": {
+      "economical": 10,
+      "realistic": 12,
+      "comfortable": 15
+    },
+    "assumptions": [
+      "Four travellers, two twin rooms, one rental car for 5 days with two drivers; exchange rate about 37.7 THB per euro (3 Nov 2026).",
+      "Camping on two nights in Khao Yai, a raft-house night on Cheow Lan Lake, hotels or guesthouses on nine nights.",
+      "Almost all local prices are planning estimates, not quotes; Thailand's tourist prices are stable but foreigner fees at parks and museums have risen (dual pricing).",
+      "Contingency is applied to local costs only. No scooter hire is budgeted."
+    ],
+    "unknownCosts": [
+      "Calypso Cabaret ticket price",
+      "Rental price and one-way fee Pattaya to Khon Kaen",
+      "Foreigner fees for Khao Sok, Mu Ko Lanta and Museum Siam in 2027",
+      "Domestic flight fares for February 2027"
+    ],
+    "materialUncertainty": false,
+    "materialUncertaintyNote": "",
+    "exceptionalJustification": "The total passes 2,000 euros mainly because of the 780-euro flight in February high season and three domestic flights, because the route covers Bangkok, the northeast and the south. The raft-house night and two stage shows are the defining experiences. A cheaper variant that drops Ko Lanta and ends in Khao Sok would save about 150 to 200 euros.",
+    "scenarioNotes": {
+      "economical": "Guesthouses, shared minivans, cheaper seats, camping, street food, shorter donation.",
+      "realistic": "Mid-size SUV, twin rooms, a raft-house package, two shows, a day boat. This is the headline.",
+      "comfortable": "Larger car, boutique hotels, VIP show seats, a premium raft house and private transfers."
+    },
+    "sourceIds": [
+      "S21",
+      "S22",
+      "S24",
+      "S25",
+      "S26",
+      "S27",
+      "S28",
+      "S32"
+    ]
+  },
+  "security": {
+    "status": "eligible",
+    "summary": "The route stays clear of every area under official advice against travel: the Cambodian border strip, the deep south and the Myanmar border. The nearest stop to the Cambodian border is Phimai, more than 100 km away. Phanom Rung was left out because it lies about 30 km from the border and advice is unclear. The risks are ordinary ones: road safety, air pollution, drink spiking, floods. LGBTQ+ travel is described as safe by the UK and Dutch advice.",
+    "assessedRoute": "Bangkok, Pattaya (Naklua), Khao Yai, Phimai, Khon Kaen, flights to Surat Thani, Khao Sok and Cheow Lan Lake, Ko Lanta, flight from Krabi.",
+    "checkedAt": "2026-11-28",
+    "advisories": [
+      {
+        "authority": "France Diplomatie (Conseils aux voyageurs, Thaïlande)",
+        "level": "Page updated 9 Nov 2026; alerts only on the page read (floods, El Niño, cannabis); zone map not read",
+        "regionsAffected": "No zones named on the page read",
+        "routeImpact": "Floods and road travel advice applies; the zone map and Sécurité page must be read before booking.",
+        "sourceId": "S01",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "authority": "UK FCDO",
+        "level": "Against all but essential travel to Pattani, Yala, Narathiwat, four Songkhla districts, the Hat Yai–Padang Besar rail line and within 20 km of the Cambodian border; updated 12 Oct 2026",
+        "regionsAffected": "Deep south and the Cambodian border strip",
+        "routeImpact": "No stop is in these areas; Phimai is well beyond 20 km; Hat Yai is not used.",
+        "sourceId": "S02",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "authority": "UK FCDO (safety and security)",
+        "level": "Generally safe for LGBT+ travellers; ordinary risks listed",
+        "regionsAffected": "Whole country",
+        "routeImpact": "IDP 1968 needed to drive, scooter hire is often unregistered, drink spiking, flash floods.",
+        "sourceId": "S03",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "authority": "Nederland Wereldwijd",
+        "level": "Yellow for the rest of Thailand; red within 5 km and orange 5–20 km of the Cambodian border, orange for the deep south and 10 km of the Myanmar border; updated 9 Nov 2026",
+        "regionsAffected": "Border strips and the three southern provinces",
+        "routeImpact": "Route is outside all red and orange areas; air pollution warning December to March.",
+        "sourceId": "S05",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "authority": "Australian Smartraveller",
+        "level": "Exercise a high degree of caution; reconsider Yala, Pattani, Narathiwat (search summary, page timed out)",
+        "regionsAffected": "Deep south; border level unconfirmed",
+        "routeImpact": "Border provinces not visited.",
+        "sourceId": "S06",
+        "checkedAt": "2026-11-28"
+      },
+      {
+        "authority": "US Department of State",
+        "level": "Search summaries of a July 2026 page: increased caution near the Cambodian border and in the three southern provinces; page returned HTTP 403",
+        "regionsAffected": "Border and deep south",
+        "routeImpact": "Not read directly.",
+        "sourceId": "S07",
+        "checkedAt": "2026-11-28"
+      }
+    ],
+    "conflictRisk": {
+      "level": "low",
+      "note": "Border fighting in 2025 and a fragile ceasefire (S30) affect only the border strip; the route's nearest point is over 100 km away (Phimai, estimate)."
+    },
+    "terrorismRisk": {
+      "level": "low",
+      "note": "Insurgent attacks occur in the deep south, which the route avoids; no route-specific warning found."
+    },
+    "kidnappingRisk": {
+      "level": "low",
+      "note": "No kidnapping advice for the route; job-scam trafficking warnings concern job offers, not tourists."
+    },
+    "regionalRestrictions": [
+      "Avoid Pattani, Yala, Narathiwat, southern Songkhla (Hat Yai included) and the Cambodian and Myanmar border strips.",
+      "Land border crossings to Cambodia are closed; no cross-border travel is planned.",
+      "Phanom Rung and Muang Tam, 24–30 km from the border, are excluded by choice."
+    ],
+    "ordinaryRisks": [
+      "Road safety: left-hand traffic, motorcycles; WHO ranking of motorcycle deaths",
+      "Air quality: Bangkok PM2.5 often moderate to poor in February (S19, S20), burning haze in the north from late February",
+      "Drink spiking and methanol alcohol (S03)",
+      "Flash floods and the rainy-season on Ko Lanta from November to March is not typical for Krabi but can occur",
+      "Jellyfish and rip currents at the coast",
+      "Cannabis: do not carry any out of Thailand; fines and prison apply (S01)",
+      "Pattaya's late-night entertainment districts: avoid them"
+    ],
+    "medicalAccess": "Good private hospitals in Bangkok and Pattaya, regional hospitals in Khon Kaen and Surat Thani, small clinics near Khao Sok and on Ko Lanta; serious cases go by road or air to Krabi or Bangkok.",
+    "insuranceConsiderations": "Insurance must cover trekking, boat transfers, medical evacuation and rental-car excess; check exclusions for motorcycles and for alcohol-related injuries.",
+    "reassessmentRequired": "Recheck all advisories before booking and two weeks before departure. Triggers: any change in the Cambodian ceasefire, a new border advisory reaching Buriram, Sa Kaeo or Nakhon Ratchasima, deep-south escalation, floods on the south, and a new France Diplomatie map. The US page was not read and Smartraveller was read through a search summary."
+  },
+  "practicalRequirements": {
+    "visa": "French citizens are visa-exempt for tourism for up to 30 days since 15 September 2026 (was 60), per a Thai MFA release read through a search summary; confirm for your nationality.",
+    "entry": "Complete the Thailand Digital Arrival Card online up to 3 days before arrival; border staff may ask for 10,000 THB per person and onward travel.",
+    "passportValidity": "At least 6 months and one blank page according to the FCDO.",
+    "permits": [
+      "No separate permits; park entry and camping through the park system"
+    ],
+    "insurance": "Medical, evacuation, rental excess, and activity cover; check scooter exclusions.",
+    "connectivity": "Good mobile coverage in towns; weak on the lake; buy a Thai eSIM.",
+    "payments": "Cards in cities; cash for markets, campsites and Isan. ATMs charge a foreign card fee.",
+    "medical": "Routine vaccines; dengue and food safety; consider mosquito protection; bring masks for PM2.5.",
+    "fuel": "Plentiful on main roads; not an issue.",
+    "equipment": [
+      "Light rain jacket",
+      "Warm layer for Khao Yai nights",
+      "KN95 masks",
+      "Modest clothing for temples",
+      "Water shoes for the lake"
+    ]
+  },
+  "advantages": [
+    "A cultural thread through trans and queer culture with real venues and organisations and a framing of discovery and community",
+    "Avoids the standard Bangkok–Chiang Mai–Phuket circuit and the burning haze of the north",
+    "Visa-free entry, safe LGBTQ+ environment per the UK and Dutch advice, and excellent food",
+    "Camping, a Khmer temple and a night on a rainforest lake in one 15-day route"
+  ],
+  "disadvantages": [
+    "Bangkok air quality is often poor in February",
+    "High flight and domestic flight costs bring the total above 2,000 euros",
+    "Three long travel days and several transfers",
+    "The pageant date is unknown and the queer events of February 2027 cannot be confirmed"
+  ],
+  "uncertainties": [
+    "Miss Tiffany's Universe 2027 final date (no announcement found; recent finals in March)",
+    "Whether Sisters Foundation and other organisations accept visitors or donations, and February–March queer arts programmes",
+    "State of the Cambodian ceasefire and the border advisories in early 2027",
+    "Thai Smartraveller and US border levels and the France Diplomatie zone map were not fully read",
+    "Show ticket prices, rental price and domestic fares in February 2027"
+  ],
+  "images": {
+    "hero": "D58-01",
+    "experience": [
+      "D58-06",
+      "D58-09",
+      "D58-04"
+    ],
+    "journey": [
+      "D58-03",
+      "D58-10",
+      "D58-08"
+    ],
+    "reality": [
+      "D58-12",
+      "D58-07",
+      "D58-11"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Conseils aux voyageurs — Thaïlande",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/thailande/",
+      "publisher": "France Diplomatie",
+      "type": "official-advisory",
+      "publishedAt": "2026-11-09",
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Page last updated 9 Nov 2026",
+        "Alerts: floods (9 Nov 2026), El Niño vigilance (4 Nov 2026), cannabis export fines since 18 Jun 2026",
+        "The Sécurité page with the zone map could not be read, so the French colour by region is not recorded"
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "Foreign travel advice Thailand — warnings",
+      "url": "https://www.gov.uk/foreign-travel-advice/thailand",
+      "publisher": "UK FCDO",
+      "type": "official-advisory",
+      "publishedAt": "2026-10-12",
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Latest update 12 Oct 2026",
+        "Advises against all but essential travel to Pattani, Yala, Narathiwat and four districts of Songkhla (Chana, Thepa, Na Thawi, Saba Yoi) and the Hat Yai–Padang Besar rail line",
+        "Advises against all but essential travel within 20 km of the Cambodian land border; land crossings suspended; several border temples closed; landmines"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "Foreign travel advice Thailand — safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security",
+      "publisher": "UK FCDO",
+      "type": "official-advisory",
+      "publishedAt": null,
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Thailand is generally a safe place for LGBT+ travellers; same-sex marriage legal since January 2025",
+        "A 1968 International Driving Permit plus the home licence is needed to drive; hire scooters are often unregistered; WHO ranks Thailand among the deadliest countries for motorcycle deaths",
+        "Drink spiking and methanol-laced alcohol; flash floods in rainy season; earthquakes in the north"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "Foreign travel advice Thailand — entry requirements",
+      "url": "https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements",
+      "publisher": "UK FCDO",
+      "type": "official-advisory",
+      "publishedAt": null,
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Visa-exempt tourist stay cut to 30 days from 15 Sep 2026 (British passports)",
+        "Thailand Digital Arrival Card mandatory since 1 May 2025, completed up to 3 days before arrival at tdac.immigration.go.th",
+        "Passport valid 6 months and 1 blank page; proof of 10,000 THB per person and onward travel may be asked"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "Reisadvies Thailand",
+      "url": "https://www.nederlandwereldwijd.nl/reizen/reisadviezen/thailand",
+      "publisher": "Nederland Wereldwijd",
+      "type": "official-advisory",
+      "publishedAt": "2026-11-09",
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Changed 9 Nov 2026: red within 5 km of the Cambodian border, orange 5–20 km, orange for Yala, Narathiwat, Pattani and four Songkhla districts and 10 km of the Myanmar border, yellow elsewhere",
+        "Ceasefire since late 2025, situation improved but unpredictable; air pollution warning especially December to March",
+        "Laws and customs towards LGBTIQ+ people comparable to the Netherlands"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "Thailand travel advice (via search summary; page timed out)",
+      "url": "https://www.smartraveller.gov.au/destinations/asia/thailand",
+      "publisher": "Australian Smartraveller",
+      "type": "official-advisory",
+      "publishedAt": null,
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Search summary: exercise a high degree of caution in Thailand overall; reconsider travel to Yala, Pattani and Narathiwat",
+        "Earlier reports of stronger advice for Cambodian border provinces; current border level not confirmed"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "Thailand travel advisory (via search summaries; page returned HTTP 403)",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/thailand.html",
+      "publisher": "US Department of State",
+      "type": "official-advisory",
+      "publishedAt": null,
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Search summary of a July 2026 page: exercise normal precautions with increased caution near the Cambodian border and in Yala, Pattani and Narathiwat",
+        "Not read directly"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "Tiffany's Show Pattaya",
+      "url": "https://www.tiffany-show.co.th/",
+      "publisher": "Tiffany's Show Pattaya",
+      "type": "operator",
+      "publishedAt": null,
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Describes itself as the world's first open stage dedicated to transgender performers; ten-act show",
+        "Reservations by phone and email; links Miss Tiffany's Universe and Miss International Queen",
+        "Show times and prices not listed on the pages read"
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "Calypso Cabaret Bangkok",
+      "url": "https://www.calypsocabaret.com/",
+      "publisher": "Calypso Cabaret",
+      "type": "operator",
+      "publishedAt": null,
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Show performed by a transgender cast, about one hour, pop and traditional pieces",
+        "Address Charoenkrung 72-76 Road (Asiatique area), booking online",
+        "Prices and times not shown on the page read"
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "Miss Tiffany's Universe",
+      "url": "https://en.wikipedia.org/wiki/Miss_Tiffany%27s_Universe",
+      "publisher": "Wikipedia",
+      "type": "reference",
+      "publishedAt": null,
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Annual pageant for Thai transgender women, held in Pattaya since 1998",
+        "Recent editions: 2024 25th, 2025 26th, 2026 27th; no 2027 information"
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "Miss Tiffany 2026 stars set to light up Thai Teaw Thai Tourism Fair",
+      "url": "https://www.pattayamail.com/latestnews/news/miss-tiffany-2026-stars-set-to-light-up-thai-teaw-thai-tourism-fair-in-bangkok-538365",
+      "publisher": "Pattaya Mail",
+      "type": "news",
+      "publishedAt": "2026-03-08",
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Article dated 8 Mar 2026 on a promotional appearance; it gives no final date"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "Thailand's Next Trans Queen — Priyakorn crowned Miss Tiffany's Universe 2025",
+      "url": "https://www.pattayamail.com/news/thailands-next-trans-queen-priyakorn-an-art-teacher-from-chonburi-crowned-miss-tiffanys-universe-2025-494193",
+      "publisher": "Pattaya Mail",
+      "type": "news",
+      "publishedAt": "2025-03-15",
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "2025 final reported in a search summary as held on 15 March 2025 at Tiffany's Show Theatre; the article text itself was not opened"
+      ]
+    },
+    {
+      "id": "S13",
+      "title": "Transgender Support in Thailand — Sisters Foundation",
+      "url": "https://gate.ngo/communityspotlights/sisters-foundation-thailand",
+      "publisher": "GATE",
+      "type": "other",
+      "publishedAt": null,
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Trans-run drop-in centre and outreach in Pattaya, health services for trans women",
+        "No visitor programme, current donation or volunteer details found; contact before visiting"
+      ]
+    },
+    {
+      "id": "S14",
+      "title": "Rainbow Sky Association of Thailand",
+      "url": "https://asiapacific.unwomen.org/en/focus-areas/trust-funds/untf/tf-rainbow-sky-thailand",
+      "publisher": "UN Women Asia-Pacific",
+      "type": "other",
+      "publishedAt": null,
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Community-based organisation working on LGBTQ+ and trans health and rights",
+        "Clinics and services, not a visitor attraction; other bodies (Thai Transgender Alliance, Tangerine Community Health Centre) found only through search summaries"
+      ]
+    },
+    {
+      "id": "S15",
+      "title": "Thailand celebrates first day of marriage equality",
+      "url": "https://www.khaosodenglish.com/news/2025/01/24/thailand-celebrates-first-day-of-marriage-equality-with-1832-couple-registers/",
+      "publisher": "Khaosod English",
+      "type": "news",
+      "publishedAt": "2025-01-24",
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Marriage Equality Act took effect 23 Jan 2025",
+        "1,832 couples registered nationwide on the first day"
+      ]
+    },
+    {
+      "id": "S16",
+      "title": "Bangkok Pride Festival 2026",
+      "url": "https://www.thailand.go.th/event-detail/bangkok-pride-festival-2026--patch-the-world-with-peace--people--pride",
+      "publisher": "Thailand Government portal",
+      "type": "government",
+      "publishedAt": null,
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "2026 festival 28 May–1 June, parade on Sunday 31 May from Nararom Intersection along Silom Road",
+        "No Bangkok Pride organisation event for February or March was found"
+      ]
+    },
+    {
+      "id": "S17",
+      "title": "Chiang Mai Pride 2026",
+      "url": "https://www.chiangmaicitylife.com/citynews/general/chiang-mai-pride-2026-kicks-off-thailands-pride-season-with-parade-and-mou-signing/",
+      "publisher": "Chiang Mai CityLife",
+      "type": "news",
+      "publishedAt": null,
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Chiang Mai Pride 2026 main event on 24 May 2026, activities into June; not in February or March"
+      ]
+    },
+    {
+      "id": "S18",
+      "title": "Gender Illumination lights Thai LGBT diversity",
+      "url": "https://www.khaosodenglish.com/life/arts/2018/05/09/gender-illumination-lights-thai-lgbt-diversity/",
+      "publisher": "Khaosod English",
+      "type": "news",
+      "publishedAt": "2018-05-09",
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Museum Siam exhibition Gender Illumination, May–Sept 2018, a timeline of gender diversity in Thailand from Ayutthaya to the present",
+        "Exhibition ended in 2018; the current programme must be checked"
+      ]
+    },
+    {
+      "id": "S19",
+      "title": "Bangkok past PM2.5 crisis stage, pollution agency says",
+      "url": "https://www.khaosodenglish.com/news/2026/03/11/bangkok-past-pm2-5-crisis-stage-pollution-agency-says/",
+      "publisher": "Khaosod English",
+      "type": "news",
+      "publishedAt": "2026-03-11",
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Bangkok past the worst of the 2026 PM2.5 crisis by 11 March 2026",
+        "Late January 2026 peak city average 55.6 µg/m³; February mostly moderate with some orange readings"
+      ]
+    },
+    {
+      "id": "S20",
+      "title": "PM2.5 returns to blanket Bangkok",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/02/26/pm25-returns-to-blanket-bangkok-prawet-lat-krabang-and-bang-rak-worst-hit",
+      "publisher": "The Star / Nation",
+      "type": "news",
+      "publishedAt": "2026-02-26",
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Smog returned to Bangkok on 26 Feb 2026",
+        "Burning haze moved north by late March 2026, with the North and Northeast most affected into April"
+      ]
+    },
+    {
+      "id": "S21",
+      "title": "Khao Yai National Park — park entry fees and camping",
+      "url": "https://khaoyainationalpark.com/en/plan-your-visit/getting-here/park-entry-fees",
+      "publisher": "Khao Yai National Park (DNP)",
+      "type": "national-park",
+      "publishedAt": null,
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Foreign adult entry reported around 400 THB (one source says 600 THB); camping 30 THB per person per night; three-person tent rental 225 THB per night",
+        "Fees vary between sources and must be rechecked"
+      ]
+    },
+    {
+      "id": "S22",
+      "title": "Phimai Historical Park",
+      "url": "https://museumthailand.com/en/museum/Phimai-Historical-Park",
+      "publisher": "Museum Thailand",
+      "type": "reference",
+      "publishedAt": null,
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Foreign entry reported at 100–200 THB depending on date; Fine Arts Department schedule not read",
+        "Khmer sanctuary in the town of Phimai"
+      ]
+    },
+    {
+      "id": "S23",
+      "title": "Thailand visa exemption scheme (press release)",
+      "url": "https://image.mfa.go.th/mfa/0/TkZZJfspCP/Visa_Exemption_Scheme/PR-eng.pdf",
+      "publisher": "Thai Ministry of Foreign Affairs",
+      "type": "government",
+      "publishedAt": null,
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "From 15 Sep 2026 the visa-free stay is 30 days (was 60) for a list of countries including France according to a search summary; extension of 30 days possible at immigration",
+        "PDF not opened; confirm on the MFA or embassy site"
+      ]
+    },
+    {
+      "id": "S24",
+      "title": "Flights from Paris to Bangkok",
+      "url": "https://www.lufthansa.com/lhg/th/en/o-d/cy-cy/paris-bangkok",
+      "publisher": "Lufthansa",
+      "type": "flight-search",
+      "publishedAt": null,
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Paris–Bangkok return fares from about 584 EUR (undated snapshot)"
+      ]
+    },
+    {
+      "id": "S25",
+      "title": "Paris to Bangkok flights (Kayak Thailand)",
+      "url": "https://www.en.kayak.co.th/flight-routes/Paris-PAR/Bangkok-TH1",
+      "publisher": "Kayak",
+      "type": "flight-search",
+      "publishedAt": null,
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Return fares between 25,217 and 36,639 THB, 12-month average 29,959 THB; September cheapest month"
+      ]
+    },
+    {
+      "id": "S26",
+      "title": "THB to EUR rate",
+      "url": "https://www.x-rates.com/calculator/?from=THB&to=EUR",
+      "publisher": "x-rates",
+      "type": "reference",
+      "publishedAt": null,
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "About 0.0265 EUR per THB on 3 Nov 2026 (about 37.7 THB per EUR)"
+      ]
+    },
+    {
+      "id": "S27",
+      "title": "Cheow Lan Lake raft house adventure with overnight stay",
+      "url": "https://www.expedia.com/things-to-do/cheow-lan-lake-raft-house-adventure-with-overnight-stay.a509980.activity-details",
+      "publisher": "Expedia",
+      "type": "operator",
+      "publishedAt": null,
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Two-day raft-house packages seen from about 240 USD to 315 USD from Krabi; one Khao Sok operator lists 11,500 THB per adult for a 2-day package"
+      ]
+    },
+    {
+      "id": "S28",
+      "title": "Krabi Airport to Koh Lanta ferry",
+      "url": "https://www.directferries.com/koh_lanta_krabi_airport_ferry.htm",
+      "publisher": "Direct Ferries",
+      "type": "transport",
+      "publishedAt": null,
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Foot-passenger ferry only, about one sailing a day, schedules conflict between sources",
+        "Prices from about 43–52 USD; to be confirmed with the operator"
+      ]
+    },
+    {
+      "id": "S29",
+      "title": "Thai-Cambodian border tensions cut visitors to historic temples by nearly 80%",
+      "url": "https://www.khaosodenglish.com/news/2025/12/22/thai-cambodian-border-tensions-cut-visitors-to-historic-temples-by-nearly-80/",
+      "publisher": "Khaosod English",
+      "type": "news",
+      "publishedAt": "2025-12-22",
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Per a search summary (page returned HTTP 403): Phanom Rung and Muang Tam reported open and judged outside high-risk zones, visitors down nearly 80% after clashes from 8 Dec 2025",
+        "Conflicting undated advisory lists were found that name Phanom Rung among closed areas"
+      ]
+    },
+    {
+      "id": "S30",
+      "title": "Thai official reaffirms commitment to ceasefire accord with Cambodia",
+      "url": "https://www.nationthailand.com/news/40073537",
+      "publisher": "Nation Thailand",
+      "type": "news",
+      "publishedAt": "2026-11-15",
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Mid-Nov 2026: Thai official reaffirms the ceasefire after Cambodian accusations of a breach; other reports say Thailand suspended the ceasefire in November, so the state of the truce is unclear"
+      ]
+    },
+    {
+      "id": "S31",
+      "title": "Climate and average weather in Bangkok",
+      "url": "https://climatestotravel.com/climate/thailand/bangkok",
+      "publisher": "Climates to Travel",
+      "type": "meteorological",
+      "publishedAt": null,
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Bangkok 1991–2020: February mean 29.2 C (min about 24.8, max about 33.7), about 20 mm rain; March about 40 mm"
+      ]
+    },
+    {
+      "id": "S32",
+      "title": "Tiffany Show Pattaya ticket only",
+      "url": "https://www.expedia.co.th/things-to-do/tiffany-show-pattaya-ticket-only.a1274053.activity-details",
+      "publisher": "Expedia Thailand",
+      "type": "operator",
+      "publishedAt": null,
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Reseller listing about 1,060 THB per adult (admission only); VIP seats 1,620–3,200 THB on other listings; undated"
+      ]
+    },
+    {
+      "id": "S33",
+      "title": "OpenStreetMap administrative boundary data (computed)",
+      "url": "https://www.openstreetmap.org/",
+      "publisher": "OpenStreetMap contributors",
+      "type": "reference",
+      "publishedAt": null,
+      "accessedAt": "2026-11-28",
+      "claims": [
+        "Straight-line distance computed on 28 Nov 2026 from Phanom Rung Historical Park to the nearest mapped Thailand–Cambodia border point: about 30 km; Muang Tam about 24 km. Other stops were not computed but are much further"
+      ]
+    }
+  ],
+  "portfolioNote": "A Thailand route added at the group's request on 2026-11-28, with trans and queer culture as its thread and nature and temples elsewhere. Chiang Mai is kept out because of March haze; see the research notes.",
+  "origin": {
+    "type": "participant-proposal",
+    "proposedAt": "2026-11-28"
+  }
+}

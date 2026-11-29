@@ -6,8 +6,9 @@ import { summaries } from '../../lib/data';
 
 const NAV: { page: Page; label: string }[] = [
   { page: 'explore', label: 'Explore' },
-  { page: 'my-evaluations', label: 'My evaluations' },
-  { page: 'group-results', label: 'Group results' },
+  { page: 'vote', label: 'Vote' },
+  { page: 'my-evaluations', label: 'My votes' },
+  { page: 'group-results', label: 'Results' },
 ];
 
 export function Header() {

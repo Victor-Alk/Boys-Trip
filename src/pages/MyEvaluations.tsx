@@ -79,8 +79,8 @@ export default function MyEvaluationsPage() {
             {loading ? 'Refreshing…' : 'Refresh from server'}
           </button>
           {nextUp && (
-            <button type="button" className="btn-bronze px-5 py-2.5" onClick={() => navigate({ page: 'explore', destinationId: nextUp.id })}>
-              Continue evaluating — {nextUp.country} →
+            <button type="button" className="btn-bronze px-5 py-2.5" onClick={() => navigate({ page: 'vote', destinationId: nextUp.id })}>
+              Continue voting — {nextUp.country} →
             </button>
           )}
         </div>
@@ -119,7 +119,7 @@ export default function MyEvaluationsPage() {
           </label>
         </div>
         {done === 0 ? (
-          <p className="mt-4 text-slate-600">No evaluations yet. Open a destination on the globe and press “Evaluate this expedition”.</p>
+          <p className="mt-4 text-slate-600">No votes yet. Open the Vote tab to go through the destinations one by one.</p>
         ) : (
           <div className="mt-4 overflow-x-auto rounded-sm border border-slate-ink/12 bg-paper">
             <table className="w-full min-w-[62rem] text-sm">
@@ -172,7 +172,7 @@ export default function MyEvaluationsPage() {
                         <span className="block text-slate-500">rev. {r.revisionNumber}</span>
                       </td>
                       <td className="px-3 py-2.5">
-                        <button type="button" className="text-xs font-semibold text-bronze-700 hover:underline" onClick={() => navigate({ page: 'explore', destinationId: r.destinationId, evaluate: true })}>
+                        <button type="button" className="text-xs font-semibold text-bronze-700 hover:underline" onClick={() => navigate({ page: 'vote', destinationId: r.destinationId })}>
                           Edit
                         </button>
                       </td>
@@ -194,7 +194,7 @@ export default function MyEvaluationsPage() {
         <ul className="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
           {remaining.map((s) => (
             <li key={s.id}>
-              <button type="button" onClick={() => navigate({ page: 'explore', destinationId: s.id })} className="flex w-full items-start justify-between gap-2 rounded-sm border border-slate-ink/12 bg-paper p-3 text-left hover:border-bronze-600">
+              <button type="button" onClick={() => navigate({ page: 'vote', destinationId: s.id })} className="flex w-full items-start justify-between gap-2 rounded-sm border border-slate-ink/12 bg-paper p-3 text-left hover:border-bronze-600">
                 <span>
                   <span className="num text-xs text-bronze-600">{s.id.slice(1)}</span> <span className="font-semibold">{s.country}</span>
                   <span className="block text-xs text-slate-500">{s.title.split('—').pop()?.trim()}</span>

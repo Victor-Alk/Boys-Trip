@@ -24,7 +24,7 @@ test('perfect scores cannot lift ineligible, over-budget, uncertain or incomplet
   // … and Taiwan (D01) lacks Victor's vote (incomplete), Sri Lanka (D10) lacks Paco's.
   const seeded = votes.filter((v) => !(v.destinationId === 'D01' && v.pid === 'victor') && !(v.destinationId === 'D10' && v.pid === 'paco'));
   await useSeededDemo(page, seedDemoBackend({ votes: seeded }));
-  await page.goto('#/group-results');
+  await page.goto('#/group-results/ranking');
   await signIn(page, 'gaetan');
   await expect(page.getByRole('heading', { name: 'Where the group is heading' })).toBeVisible();
 

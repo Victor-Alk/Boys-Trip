@@ -8,6 +8,7 @@ import { summaries } from './lib/data';
 
 const MyEvaluationsPage = lazy(() => import('./pages/MyEvaluations'));
 const GroupResultsPage = lazy(() => import('./pages/GroupResults'));
+const VotePage = lazy(() => import('./pages/Vote'));
 
 export function App() {
   const route = useRoute();
@@ -15,7 +16,7 @@ export function App() {
 
   useEffect(() => {
     const s = summaries.find((x) => x.id === route.destinationId);
-    document.title = s && route.page === 'explore' ? `${s.country} — The Great Expedition 2027` : route.page === 'my-evaluations' ? 'My evaluations — The Great Expedition 2027' : route.page === 'group-results' ? 'Group results — The Great Expedition 2027' : 'The Great Expedition — February–March 2027';
+    document.title = s && route.page === 'explore' ? `${s.country} — The Great Expedition 2027` : route.page === 'vote' ? 'Vote — The Great Expedition 2027' : route.page === 'my-evaluations' ? 'My votes — The Great Expedition 2027' : route.page === 'group-results' ? 'Results — The Great Expedition 2027' : 'The Great Expedition — February–March 2027';
   }, [route.page, route.destinationId]);
 
   return (
@@ -51,6 +52,7 @@ export function App() {
       <div id="main-content" tabIndex={-1} className="outline-none">
         {route.page === 'explore' && <ExplorePage />}
         <Suspense fallback={<p className="p-10 text-center text-sm text-slate-500">Loading…</p>}>
+          {route.page === 'vote' && <VotePage />}
           {route.page === 'my-evaluations' && <MyEvaluationsPage />}
           {route.page === 'group-results' && <GroupResultsPage />}
         </Suspense>

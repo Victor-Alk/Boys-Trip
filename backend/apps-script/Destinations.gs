@@ -64,4 +64,5 @@ var DESTINATION_REGISTRY = {
   "D55": {"name":"South Africa","title":"South Africa — Escarpment, Lowveld Bush and the Amphitheatre Wall","version":"1.0.0","securityStatus":"eligible","realisticTotalEUR":2381.88,"budgetStatus":"exceptional","materialUncertainty":false,"pending":false},
   "D56": {"name":"Chile","title":"Chile — Granite Towers, Gravel Roads and Hanging Glaciers","version":"1.0.0","securityStatus":"eligible","realisticTotalEUR":3318.46,"budgetStatus":"outside-budget","materialUncertainty":true,"pending":false},
   "D57": {"name":"Argentina","title":"Argentina — Carnival of the Devils in the Painted Quebrada","version":"1.0.0","securityStatus":"eligible","realisticTotalEUR":2434.18,"budgetStatus":"exceptional","materialUncertainty":false,"pending":false},
+  "D58": {"name":"Thailand","title":"Thailand — Trans and Queer Culture, from Bangkok to the Andaman","version":"1.0.0","securityStatus":"eligible","realisticTotalEUR":2123.83,"budgetStatus":"exceptional","materialUncertainty":false,"pending":false},
 };

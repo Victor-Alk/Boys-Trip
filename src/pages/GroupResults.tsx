@@ -3,7 +3,8 @@ import { useSession } from '../state/session';
 import { useEvaluations } from '../state/evaluations';
 import { useCollective } from '../hooks/useCollective';
 import { summaries, summaryById, configuration, questionnaire, participantName } from '../lib/data';
-import { navigate } from '../lib/router';
+import { navigate, routeToHash, useRoute, type ResultsView } from '../lib/router';
+import { Leaderboard } from '../components/results/Leaderboard';
 import { EXCEPTIONAL_MAX_EUR, formatEUR, PREFERRED_MAX_EUR } from '../lib/budget';
 import {
   buildShortlist,
@@ -41,6 +42,7 @@ function consensusLabel(st: DestinationStats): { label: string; cls: string } {
 
 export default function GroupResultsPage() {
   const { session, openSignIn } = useSession();
+  const view: ResultsView = useRoute().view;
   const { completion, results, novelty, responses, loading, refresh, loadError } = useEvaluations();
   const [weightMode, setWeightMode] = useState(false);
   const [weights, setWeights] = useState<Weights>(EQUAL_WEIGHTS);
@@ -58,7 +60,7 @@ export default function GroupResultsPage() {
       <main className="mx-auto max-w-3xl px-6 py-20 text-center">
         <p className="eyebrow text-bronze-600">Group results</p>
         <h1 className="mt-2 text-4xl font-semibold">Collective results are private</h1>
-        <p className="mx-auto mt-3 max-w-lg text-slate-600">Sign in to see completion, consensus and the eligible ranking. Scores for a destination are revealed only after all four participants have evaluated it.</p>
+        <p className="mx-auto mt-3 max-w-lg text-slate-600">Sign in to see who has voted, the live leaderboard and the official ranking.</p>
         <button type="button" className="btn-primary mt-6" onClick={openSignIn}>
           Sign in
         </button>
@@ -128,8 +130,7 @@ export default function GroupResultsPage() {
           <p className="eyebrow text-bronze-600">Group results</p>
           <h1 className="mt-1 text-4xl font-semibold">Where the group is heading</h1>
           <p className="mt-2 max-w-2xl text-sm text-slate-600">
-            Subjective preferences, not travel facts. Reveal policy: <span className="font-semibold">{results?.policy ?? '—'}</span>
-            {results?.blindVoting ? ' — scores appear only once all four have evaluated a destination.' : '.'} Destinations that fail security or exceed €2,500 can never enter the eligible ranking.
+            {results?.policy === 'always' ? 'Votes appear as soon as they are saved.' : 'Scores for a destination appear once all four have voted on it.'} Only security-eligible destinations up to €2,500 can enter the official ranking.
           </p>
         </div>
         <button type="button" className="btn-ghost text-xs" onClick={() => void refresh()} disabled={loading}>
@@ -138,6 +139,29 @@ export default function GroupResultsPage() {
       </div>
       {loadError && <p className="mt-3 text-sm text-red-warn">Could not load results: {loadError}</p>}
 
+      <nav className="mt-6 flex gap-1 overflow-x-auto border-b border-slate-ink/15" aria-label="Results views">
+        {(
+          [
+            ['leaderboard', 'Leaderboard'],
+            ['ranking', 'Official ranking'],
+            ['insights', 'Charts & comparisons'],
+          ] as const
+        ).map(([v, l]) => (
+          <a
+            key={v}
+            href={routeToHash({ page: 'group-results', view: v })}
+            aria-current={view === v ? 'page' : undefined}
+            className={`-mb-px whitespace-nowrap border-b-2 px-3 py-2 text-sm font-semibold ${view === v ? 'border-bronze-600 text-slate-ink' : 'border-transparent text-slate-500 hover:text-slate-ink'}`}
+          >
+            {l}
+          </a>
+        ))}
+      </nav>
+
+      {view === 'leaderboard' && <Leaderboard />}
+
+      {view === 'ranking' && (
+        <>
       <section className="mt-8 grid grid-cols-2 gap-px overflow-hidden rounded-sm border border-slate-ink/10 bg-slate-ink/10 sm:grid-cols-4 lg:grid-cols-8" aria-label="Completion tracking">
         {tracking.map(([l, v]) => (
           <div key={l} className="bg-paper px-3 py-3">
@@ -335,6 +359,11 @@ export default function GroupResultsPage() {
         </div>
       </section>
 
+        </>
+      )}
+
+      {view === 'insights' && (
+        <>
       {/* Heatmap */}
       <section className="mt-12">
         <div className="flex flex-wrap items-end justify-between gap-3">
@@ -510,6 +539,8 @@ export default function GroupResultsPage() {
           ))}
         </div>
       </section>
+        </>
+      )}
       <p className="mt-10 text-center text-[0.7rem] text-slate-500">Questionnaire version {questionnaire.version} · statistics computed from responses the server has revealed to you.</p>
     </main>
   );

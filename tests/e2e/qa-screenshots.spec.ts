@@ -60,6 +60,8 @@ test('desktop captures', async ({ page }) => {
   await page.goto('#/group-results');
   await expect(page.getByRole('heading', { name: 'Where the group is heading' })).toBeVisible();
   await shot(page, 'desktop-07-group-results-top');
+  await page.goto('#/group-results/ranking');
+  await expect(page.getByRole('heading', { name: /^Eligible ranking/ })).toBeVisible();
   await shot(page, 'desktop-08-group-results-ranking', { scrollToHeading: /^Eligible ranking/ });
 });
 
