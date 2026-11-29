@@ -133,12 +133,13 @@
 }
 
 /* ---------- Globe markers (HTML elements rendered by globe.gl) ---------- */
+/* The button is exactly the 22 px pin: the renderer centres the element on its coordinate, so the label
+   hangs outside the box instead of pushing the pin off the place. */
 .ge-marker {
   position: relative;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  transform: translate(-11px, -11px);
+  display: block;
+  width: 22px;
+  height: 22px;
   background: none;
   border: 0;
   padding: 0;
@@ -183,8 +184,11 @@
   pointer-events: none;
 }
 .ge-marker .ge-label {
+  position: absolute;
+  left: calc(100% + 6px);
+  top: 50%;
   opacity: 0;
-  transform: translateX(-4px);
+  transform: translate(-4px, -50%);
   white-space: nowrap;
   padding: 2px 6px;
   border-radius: 2px;
@@ -206,7 +210,7 @@
 .ge-marker:focus-visible .ge-label,
 .ge-marker.is-selected .ge-label {
   opacity: 1;
-  transform: none;
+  transform: translate(0, -50%);
 }
 .ge-marker:hover .ge-pin,
 .ge-marker:focus-visible .ge-pin { transform: scale(1.2); }
@@ -282,3 +286,53 @@
 .ge-stop:focus-visible .ge-stop-name,
 .ge-stop.is-active .ge-stop-name { opacity: 1; }
 .ge-stop.is-active .ge-stop-name { background: var(--color-bronze-600); color: var(--color-ivory); }
+
+/* ---------- Journey stops on the main globe ---------- */
+/* A fixed 18 px box, so the renderer's centring puts the dot exactly on the place; the name hangs to the right. */
+.ge-gstop {
+  position: relative;
+  width: 18px;
+  height: 18px;
+  background: none;
+  border: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  cursor: pointer;
+}
+.ge-gstop .ge-stop-num {
+  min-width: 18px;
+  height: 18px;
+  padding: 0 3px;
+  font-size: 9.5px;
+  background: var(--color-ivory);
+  color: var(--color-midnight-900);
+  border: 1.5px solid var(--color-bronze-600);
+}
+.ge-gstop .ge-stop-name {
+  position: absolute;
+  left: calc(100% + 5px);
+  top: 50%;
+  transform: translateY(-50%);
+}
+.ge-gstop:hover .ge-stop-num,
+.ge-gstop:focus-visible .ge-stop-num,
+.ge-gstop.is-active .ge-stop-num {
+  transform: scale(1.3);
+  background: var(--color-bronze-600);
+  color: var(--color-ivory);
+  border-color: var(--color-ivory);
+}
+.ge-gstop:hover .ge-stop-name,
+.ge-gstop:focus-visible .ge-stop-name,
+.ge-gstop.is-active .ge-stop-name { opacity: 1; }
+.ge-gstop.is-active .ge-stop-name { background: var(--color-bronze-600); color: var(--color-ivory); }
+.ge-gstop:focus-visible { outline: none; }
+.ge-gstop:focus-visible .ge-stop-num { outline: 2px solid var(--color-sand-400); outline-offset: 2px; }
+@media (pointer: coarse) {
+  .ge-gstop::before { content: ''; position: absolute; left: -11px; top: -11px; width: 40px; height: 40px; border-radius: 9999px; }
+}
+/* While a journey is shown: its own marker steps back, the other destinations fade a little. */
+.ge-marker.has-route .ge-pin { opacity: 0.35; }
+.ge-marker.has-route .ge-label { opacity: 0; }
+.ge-marker.is-muted { opacity: 0.55; }
+.ge-marker.is-muted.is-dimmed { opacity: 0.22; }

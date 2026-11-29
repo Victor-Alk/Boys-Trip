@@ -6,6 +6,11 @@ import { bestTimingLabel, tagLabel } from '../../lib/labels';
 import { DestinationPicker } from './DestinationPicker';
 import { useSession } from '../../state/session';
 import { useEvaluations } from '../../state/evaluations';
+import { loadDestination, loadImageCredits } from '../../lib/data';
+import type { Destination, ImageCredit } from '../../types/destination';
+import type { GlobeRoute } from './GlobeView';
+import { StopCard } from './StopCard';
+import { DEFAULT_LEG_COLOR, LEG_COLOR } from './routeStyle';
 
 const GlobeView = lazy(() => import('./GlobeView'));
 
@@ -21,6 +26,20 @@ function webglAvailable(): boolean {
 /** Phones and tablets: no hover, so a tapped marker shows a preview card instead of jumping straight to its slides. */
 function isTouchOnly(): boolean {
   return typeof window !== 'undefined' && !!window.matchMedia?.('(hover: none)').matches;
+}
+
+/** Below the desktop layout the stop card spans the width of the globe and covers its lower part. */
+function useNarrow(): boolean {
+  const query = '(max-width: 1023px)';
+  const [narrow, setNarrow] = useState(() => typeof window !== 'undefined' && !!window.matchMedia?.(query).matches);
+  useEffect(() => {
+    const mq = window.matchMedia?.(query);
+    if (!mq) return;
+    const on = () => setNarrow(mq.matches);
+    mq.addEventListener('change', on);
+    return () => mq.removeEventListener('change', on);
+  }, []);
+  return narrow;
 }
 
 class GlobeBoundary extends Component<{ fallback: ReactNode; children: ReactNode }, { failed: boolean }> {
@@ -40,7 +59,8 @@ interface Props {
   destinations: DestinationSummary[];
   visibleIds: Set<string>;
   selectedId: string | null;
-  onSelect: (id: string) => void;
+  /** Open a destination (optionally on a given slide). */
+  onSelect: (id: string, slide?: 1 | 2 | 3) => void;
   totalFor: (s: DestinationSummary) => number;
   /** Extra controls shown under the search box (trip categories). */
   overlay?: ReactNode;
@@ -56,8 +76,48 @@ export function GlobePanel({ destinations, visibleIds, selectedId, onSelect, tot
   const [resetSignal, setResetSignal] = useState(0);
   const [glOk] = useState(() => (typeof document !== 'undefined' ? webglAvailable() : false));
   const [touch] = useState(isTouchOnly);
+  const narrow = useNarrow();
   const filtered = visibleIds.size !== destinations.length;
   const highlight = useMemo(() => (filtered ? visibleIds : null), [filtered, visibleIds]);
+
+  // The journey of the destination being looked at (selected, or previewed on a phone) is drawn on the globe.
+  const activeId = preview ?? selectedId;
+  const [loaded, setLoaded] = useState<{ id: string; d: Destination; credits: Map<string, ImageCredit> } | null>(null);
+  const [stopSel, setStopSel] = useState<{ id: string; stop: string } | null>(null);
+  useEffect(() => {
+    if (!activeId || !glOk) return;
+    let alive = true;
+    Promise.all([loadDestination(activeId), loadImageCredits(activeId)])
+      .then(([d, credits]) => alive && setLoaded({ id: activeId, d, credits }))
+      .catch((err) => console.warn('Could not load the journey for the globe', err));
+    return () => {
+      alive = false;
+    };
+  }, [activeId, glOk]);
+  const journey = loaded && loaded.id === activeId ? loaded : null;
+  const route = useMemo<GlobeRoute | null>(() => (journey ? { id: journey.id, stops: journey.d.route.stops, legs: journey.d.route.legs } : null), [journey]);
+  const stopId = stopSel && stopSel.id === activeId ? stopSel.stop : null;
+  const selectStop = (id: string | null) => {
+    setHover(null);
+    setStopSel(id && activeId ? { id: activeId, stop: id } : null);
+  };
+  const focusJourney = (touch && !!preview) || (!!stopId && (narrow || touch));
+  const legModes = useMemo(() => {
+    const modes = new Set((route?.legs ?? []).map((l) => (l.mode === 'flight' ? 'flight' : l.mode === 'boat' ? 'boat' : l.mode === 'trek' || l.mode === 'walk' ? 'foot' : 'ground')));
+    return (['ground', 'flight', 'boat', 'foot'] as const).filter((m) => modes.has(m));
+  }, [route]);
+
+  // Escape closes the stop card first.
+  useEffect(() => {
+    if (!stopId) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return;
+      e.stopImmediatePropagation();
+      setStopSel(null);
+    };
+    window.addEventListener('keydown', onKey, true);
+    return () => window.removeEventListener('keydown', onKey, true);
+  }, [stopId]);
 
   // Full-screen globe (phones): lock the page behind it and close with Escape.
   useEffect(() => {
@@ -72,10 +132,11 @@ export function GlobePanel({ destinations, visibleIds, selectedId, onSelect, tot
     };
   }, [expanded]);
 
-  const open = (id: string) => {
+  const open = (id: string, slide?: 1 | 2 | 3) => {
     setPreview(null);
     setExpanded(false);
-    onSelect(id);
+    setStopSel(null);
+    onSelect(id, slide);
   };
   const onMarker = (id: string) => {
     if (touch) {
@@ -120,6 +181,11 @@ export function GlobePanel({ destinations, visibleIds, selectedId, onSelect, tot
               onHover={onHover}
               satellite={satellite}
               resetSignal={resetSignal}
+              route={route}
+              activeStopId={stopId}
+              onStopSelect={selectStop}
+              compact={touch}
+              stopCardBelow={touch || narrow || expanded}
             />
           </Suspense>
         </GlobeBoundary>
@@ -127,9 +193,10 @@ export function GlobePanel({ destinations, visibleIds, selectedId, onSelect, tot
         fallback
       )}
 
-      {/* Fade behind the search and chips so markers passing underneath don't clutter them. */}
-      <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 z-10 h-32 bg-gradient-to-b from-midnight-950/85 via-midnight-950/45 to-transparent" />
-      <div className="absolute inset-x-3 top-3 z-20 flex flex-col items-start gap-2">
+      {/* Fade behind the search and chips so markers passing underneath don't clutter them.
+          Phones: hidden while a preview or stop card is open, so the journey stays visible above the card. */}
+      <div aria-hidden className={`pointer-events-none absolute inset-x-0 top-0 z-10 h-32 bg-gradient-to-b from-midnight-950/85 via-midnight-950/45 to-transparent ${focusJourney ? 'hidden' : ''}`} />
+      <div className={`absolute inset-x-3 top-3 z-20 flex-col items-start gap-2 ${focusJourney ? 'hidden' : 'flex'}`}>
         <DestinationPicker destinations={destinations} selectedId={selectedId} onSelect={open} />
         {overlay && <div className="max-w-full">{overlay}</div>}
       </div>
@@ -146,6 +213,26 @@ export function GlobePanel({ destinations, visibleIds, selectedId, onSelect, tot
               </span>
             ))}
             <span className="mt-0.5 text-ivory/55">€+ exceptional · €! over €2,500</span>
+            {route && journey && (
+              <>
+                <span className="eyebrow mt-1 text-[0.6rem] text-sand-400">Journey · {journey.d.country}</span>
+                {legModes.map((m) => (
+                  <span key={m} className="flex items-center gap-1.5">
+                    <span
+                      aria-hidden
+                      className="inline-block h-0.5 w-5 rounded-full"
+                      style={
+                        m === 'flight'
+                          ? { backgroundImage: `repeating-linear-gradient(90deg, ${LEG_COLOR.flight} 0 4px, transparent 4px 7px)` }
+                          : { background: m === 'boat' ? LEG_COLOR.boat : m === 'foot' ? LEG_COLOR.trek : DEFAULT_LEG_COLOR }
+                      }
+                    />
+                    {m === 'ground' ? 'Road or rail' : m === 'flight' ? 'Flight' : m === 'boat' ? 'Boat' : 'On foot'}
+                  </span>
+                ))}
+                <span className="text-ivory/55">{touch ? 'Tap' : 'Click'} a numbered stop for photos and details</span>
+              </>
+            )}
           </div>
           <button type="button" className="btn-ghost-dark bg-midnight-950/60 px-2.5 py-1.5 text-xs backdrop-blur-sm lg:hidden" aria-expanded={legendOpen} aria-controls="globe-legend" onClick={() => setLegendOpen((v) => !v)}>
             {legendOpen ? 'Hide legend' : 'Legend'}
@@ -179,15 +266,42 @@ export function GlobePanel({ destinations, visibleIds, selectedId, onSelect, tot
         </p>
       )}
 
-      {previewed && (
+      {journey && stopId && (
+        <StopCard
+          key={`${journey.id}:${stopId}`}
+          d={journey.d}
+          credits={journey.credits}
+          stopId={stopId}
+          onSelectStop={(id) => selectStop(id)}
+          onClose={() => setStopSel(null)}
+          onOpenJourney={() => open(journey.id, 2)}
+        />
+      )}
+
+      {/* Phones: a slim preview, so the journey drawn on the globe stays visible above it. */}
+      {previewed && !stopId && (
         <div role="region" aria-label={`Preview: ${previewed.country}`} className="absolute inset-x-3 bottom-14 z-30 rounded-sm border border-white/15 bg-midnight-900/95 p-3 text-xs shadow-2xl backdrop-blur">
           <div className="flex items-start justify-between gap-2">
-            <DestinationFacts d={previewed} total={totalFor(previewed)} />
+            <div className="min-w-0">
+              <p className="eyebrow truncate text-[0.6rem] text-sand-400">
+                {previewed.id} · {previewed.country} — {previewed.region}
+              </p>
+              <p className="mt-0.5 font-display text-[0.95rem] leading-snug text-ivory">{previewed.title.split('—').pop()?.trim()}</p>
+            </div>
             <button type="button" className="-mr-1 -mt-1 rounded-sm px-2 py-1 text-base text-ivory/70 hover:bg-white/10" aria-label="Close preview" onClick={() => setPreview(null)}>
               ✕
             </button>
           </div>
-          <button type="button" className="mt-3 w-full rounded-sm bg-sand-400 px-3 py-2 text-sm font-semibold text-midnight-900" onClick={() => open(previewed.id)}>
+          <p className="num mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-ivory/80">
+            <span>{previewed.totalDays} days</span>
+            <span aria-hidden className="text-ivory/30">·</span>
+            <span className="font-semibold text-ivory">{formatEUR(totalFor(previewed))} pp</span>
+            <span aria-hidden className="text-ivory/30">·</span>
+            <span>{bestTimingLabel(previewed.februaryRating, previewed.marchRating, previewed.preferredMonth)}</span>
+            <SecurityBadge status={previewed.securityStatus} dark />
+          </p>
+          {route && route.id === previewed.id && <p className="mt-1.5 text-[0.7rem] text-ivory/60">Tap a numbered stop on the globe to see the place and its photos.</p>}
+          <button type="button" className="mt-2.5 w-full rounded-sm bg-sand-400 px-3 py-2 text-sm font-semibold text-midnight-900" onClick={() => open(previewed.id)}>
             Open this expedition →
           </button>
         </div>

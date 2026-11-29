@@ -48,9 +48,9 @@ export function ExplorePage() {
   );
   const visibleIds = useMemo(() => new Set(visible.map((s) => s.id)), [visible]);
 
-  const select = useCallback((id: string) => {
+  const select = useCallback((id: string, slide?: 1 | 2 | 3) => {
     prefetchDestination(id);
-    navigate({ page: 'explore', destinationId: id });
+    navigate({ page: 'explore', destinationId: id, ...(slide ? { slide } : {}) });
     if (window.matchMedia('(max-width: 1023px)').matches) {
       // Land the slide just below the sticky header rather than underneath it.
       setTimeout(() => {
