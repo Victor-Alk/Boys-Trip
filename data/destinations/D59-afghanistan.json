@@ -1,0 +1,1398 @@
+{
+  "id": "D59",
+  "slug": "afghanistan",
+  "version": "1.0.0",
+  "lastUpdated": "2026-11-29",
+  "country": "Afghanistan",
+  "region": "Kabul, Panjshir, Bamiyan and Band-e Amir (central highlands), the Salang crossing, Mazar-i-Sharif and Balkh, Herat; optional Minaret of Jam and Wakhan Corridor",
+  "continent": "Asia",
+  "title": "Afghanistan — Buddha Niches, Frozen Lakes and the Tilework of Herat",
+  "subtitle": "Bamiyan, Band-e Amir, Balkh and Herat: cannot currently be recommended",
+  "summary": "The Bamiyan cliffs, the travertine lakes of Band-e Amir and the Timurid tilework of Herat are among Asia's great landscapes and monuments, but the UK, France, the Netherlands, Australia and the US all advise against all travel to Afghanistan, citing terrorism, the detention of foreigners and no consular support.",
+  "introduction": "The concept would cross the Hindu Kush in late winter. From Kabul and the Panjshir valley a hired driver climbs to Bamiyan, where empty Buddha niches, cave monasteries and the ruined citadel of Shahr-e Gholghola fill a 2,500-m valley, then on to the six frozen lakes of Band-e Amir. North through the Salang tunnel lie Mazar-i-Sharif's Blue Mosque and Balkh, once Bactra, and a flight west reaches Herat's Friday Mosque and citadel. It is shown here only as a geographical concept: every government consulted advises against all travel to Afghanistan.",
+  "exceptional": {
+    "vsOman": "Oman is a self-driven tent trip through a safe, open country; Afghanistan would be a guided, driver-led trip through a de facto Taliban state in winter, with travel letters for each province, no consular support and an active terrorist threat that has already killed foreign tourists in Bamiyan.",
+    "vsPackageTourism": "A handful of specialist operators sell small-group Afghanistan tours with local fixers; there is no mass tourism, and every trip depends on Taliban permissions that can change without notice.",
+    "vsPortfolio": "No other portfolio concept combines Gandharan Buddhist heritage, Timurid Islamic architecture and the Hindu Kush; D22 Pakistan (also excluded) and D45 Kazakhstan touch parts of the same Silk Road world."
+  },
+  "coordinates": {
+    "lat": 34.83,
+    "lng": 67.5,
+    "label": "Bamiyan and Band-e Amir, central highlands"
+  },
+  "duration": {
+    "totalDays": 14,
+    "internationalTravelDays": 2,
+    "note": "Indicative only; the route is not operational. About 12 days on the ground plus two flight days: Kabul and Panjshir (3 days), Bamiyan and Band-e Amir (4), the Salang crossing to Mazar-i-Sharif and Balkh (2-3), and Herat (3)."
+  },
+  "recommendedTravelWindow": {
+    "preferredMonth": "March",
+    "window": "Late March, after Ramadan, if the route ever becomes feasible",
+    "rationale": "February is deep winter on the central highlands, with snow-closed passes to Bamiyan and Band-e Amir and Salang closures, and Ramadan (about 8 February to 9 March 2027) closes daytime eating places. Late March is milder and after Eid, but roads to Band-e Amir can still be snowbound."
+  },
+  "februarySuitability": {
+    "rating": "poor",
+    "summary": "Deep winter: Bamiyan averages about 2 C by day and -6 C at night, Band-e Amir is frozen and its road often snowbound, and the Kabul-Bamiyan passes and the Salang tunnel are subject to snow and avalanche closures; a specialist operator's winter tour leaves out Bamiyan and Band-e Amir for this reason. Ramadan from about 8 February is strictly enforced."
+  },
+  "marchSuitability": {
+    "rating": "fair",
+    "summary": "Milder in Kabul, Mazar and Herat, but March is the wettest month in Kabul and Bamiyan and the highlands still hold snow. Ramadan ends about 9 March (Eid about 9-11 March). Nowruz (21 March) has been played down by the Taliban authorities (not verified for 2027)."
+  },
+  "climate": {
+    "regionNote": "Continental and dry, with altitude dominating: Kabul (about 1,800 m) and Bamiyan (about 2,500 m) have cold, snowy winters; Band-e Amir lies at about 2,900 m; Mazar-i-Sharif (about 380 m) and Herat (about 930 m) are lower and milder. Precipitation falls mainly from December to April, as snow on the highlands. Figures are rounded planning values, not forecasts.",
+    "february": {
+      "dayTempC": [
+        2,
+        12
+      ],
+      "nightTempC": [
+        -6,
+        0
+      ],
+      "rainfall": "Snow and rain; about 60 mm in Kabul and Bamiyan",
+      "humidity": "Moderate",
+      "notes": "Mean highs about 2 C in Bamiyan, 6 C in Kabul and 11-12 C in Mazar and Herat; mean lows about -6 C in Bamiyan and -3 C in Kabul, colder on clear nights and at Band-e Amir (about 2,900 m)."
+    },
+    "march": {
+      "dayTempC": [
+        8,
+        18
+      ],
+      "nightTempC": [
+        -4,
+        5
+      ],
+      "rainfall": "The wettest month: about 80 mm in Kabul and Bamiyan, snow on the passes",
+      "humidity": "Moderate",
+      "notes": "Mean highs about 8 C in Bamiyan, 13 C in Kabul and 16-18 C in Mazar and Herat; Bamiyan still freezes at night."
+    },
+    "snowAndMountainAccess": "The roads from Kabul to Bamiyan cross passes of about 3,000 m (Unai and Hajigak to the south, Shibar to the north) and can close for days in heavy snow. Band-e Amir (about 2,900 m, 75 km west of Bamiyan) is frozen in February and its access road is often snowbound until spring. The Salang tunnel (about 3,400 m) on the Kabul-Mazar road is regularly closed by snow and avalanches in late winter. The Minaret of Jam and the Wakhan Corridor are in practice inaccessible in deep winter.",
+    "seaConditions": "Not relevant: Afghanistan is landlocked.",
+    "airQuality": "Kabul has severe winter air pollution from coal, wood and waste burning, worst from December to February; it improves in March.",
+    "wildlifeSeasonality": "Not a wildlife trip. Band-e Amir is a national park; the Wakhan holds Marco Polo sheep and snow leopards, out of reach in this season.",
+    "holidaysAndFestivals": [
+      {
+        "name": "Ramadan",
+        "dates": "About 8 February - 9 March 2027",
+        "impact": "Strictly enforced: no eating, drinking or smoking in public by day, restaurants closed until sunset, shorter working hours and slower permits; hotels may serve foreigners discreetly."
+      },
+      {
+        "name": "Eid al-Fitr",
+        "dates": "About 9-11 March 2027 (moon-sighting dependent)",
+        "impact": "Public holiday of several days; offices and the ministry issuing travel letters close, and roads and flights are busy."
+      },
+      {
+        "name": "Nowruz",
+        "dates": "21 March 2027",
+        "impact": "The Persian new year has been played down by the Taliban authorities and the traditional festivities at Mazar-i-Sharif's shrine may not take place; not verified for 2027."
+      }
+    ],
+    "ramadan2027": "Highly relevant: Ramadan is expected from about 8 February to 9 March 2027 and is strictly enforced, so daytime public eating stops, many restaurants close until iftar and administrative processes slow. A late-March departure avoids it.",
+    "lunarNewYear2027": "Not relevant: Lunar New Year (6 February 2027) has no effect on Afghanistan.",
+    "tourismDemand": "Very low: small numbers of foreign tourists, mostly with specialist operators, plus domestic visitors to Bamiyan and Band-e Amir in summer. Winter demand is minimal.",
+    "flightPriceSeasonality": "Kabul is served via Dubai (flydubai) and other Gulf and regional hubs; no 2027 fare was quoted, and fares are unlikely to differ much between February and March outside the Eid peak.",
+    "sourceIds": [
+      "S12",
+      "S14",
+      "S15",
+      "S16"
+    ]
+  },
+  "geography": {
+    "tags": [
+      "mountains",
+      "lakes",
+      "high-altitude-plateau",
+      "rivers",
+      "rural-agricultural",
+      "urban"
+    ],
+    "summary": "The Hindu Kush and its western spurs (Koh-i Baba) divide Afghanistan: the Kabul basin and the Panjshir valley to the east, the high Hazarajat around Bamiyan and Band-e Amir in the centre, the Balkh plain of the Amu Darya to the north and the Hari Rud oasis of Herat to the west.",
+    "distinctive": "Band-e Amir's six lakes are held back by natural travertine dams at about 2,900 m, a rare formation; Bamiyan is a green valley beneath red sandstone cliffs with the Koh-i Baba behind.",
+    "landscapes": [
+      {
+        "name": "Bamiyan valley",
+        "type": "mountains",
+        "description": "A 2,500-m valley under sandstone cliffs carved with Buddha niches and cave monasteries, with the snowy Koh-i Baba to the south."
+      },
+      {
+        "name": "Band-e Amir lakes",
+        "type": "lakes",
+        "description": "Six deep-blue lakes behind travertine dams, Afghanistan's first national park; frozen in winter."
+      },
+      {
+        "name": "Panjshir valley",
+        "type": "rivers",
+        "description": "A narrow river valley in the Hindu Kush north-east of Kabul, with stone villages and terraced fields."
+      },
+      {
+        "name": "Salang pass and the Hindu Kush",
+        "type": "mountains",
+        "description": "The main road north crosses the range through a tunnel at about 3,400 m."
+      },
+      {
+        "name": "Balkh plain and Herat oasis",
+        "type": "rural-agricultural",
+        "description": "Irrigated lowland plains of the Amu Darya and Hari Rud, with mud-brick villages, orchards and ancient city walls."
+      }
+    ]
+  },
+  "culture": {
+    "tags": [
+      "archaeology",
+      "ancient-civilisations",
+      "buddhist-heritage",
+      "islamic-heritage",
+      "historic-cities",
+      "architecture",
+      "crafts",
+      "markets"
+    ],
+    "summary": "Afghanistan sits on the old Silk Road crossroads: Gandharan Buddhist monasteries at Bamiyan, ancient Bactra at Balkh, the Ghurid Minaret of Jam and the Timurid capital of Herat, with Hazara, Tajik, Pashtun and Uzbek communities and living crafts such as Herat glass-blowing and tilework and Istalif pottery. Under Taliban rule, music, many images of people and much of public cultural life are restricted, and women are largely excluded from public life."
+  },
+  "culturalHighlights": [
+    {
+      "name": "Bamiyan Buddha niches and cave monasteries",
+      "kind": "UNESCO World Heritage site",
+      "description": "The niches of the two monumental Buddhas destroyed in 2001 and hundreds of painted monastic caves in the cliff; listed by UNESCO in 2003 as a site in danger.",
+      "immersive": false
+    },
+    {
+      "name": "Friday Mosque of Herat",
+      "kind": "Mosque and tile workshop",
+      "description": "A Ghurid and Timurid congregational mosque whose tilework is still repaired by craftsmen in a workshop within the mosque.",
+      "immersive": true
+    },
+    {
+      "name": "Blue Mosque (Shrine of Hazrat Ali), Mazar-i-Sharif",
+      "kind": "Shrine",
+      "description": "A fifteenth-century shrine covered in blue tile, the spiritual centre of northern Afghanistan.",
+      "immersive": false
+    },
+    {
+      "name": "Balkh, the ancient Bactra",
+      "kind": "Ancient city",
+      "description": "Mud-brick walls of one of Central Asia's oldest cities, the Noh Gonbad mosque and the shrine of Khwaja Parsa.",
+      "immersive": false
+    },
+    {
+      "name": "Hazara guesthouses in Bamiyan",
+      "kind": "Local hospitality",
+      "description": "Small family-run guesthouses and teahouses in the Bamiyan bazaar, where most hosts are Hazara, a community that has suffered targeted attacks.",
+      "immersive": true
+    }
+  ],
+  "adventureHighlights": [
+    {
+      "name": "Winter crossing of the Hindu Kush",
+      "description": "Kabul to Bamiyan over 3,000-m passes and Kabul to Mazar through the Salang tunnel, by hired 4x4 with driver, with chains, delays and possible closures.",
+      "requires": [
+        "guide",
+        "permit",
+        "weather-dependent"
+      ]
+    },
+    {
+      "name": "Band-e Amir in snow",
+      "description": "Walks along the frozen lakes and travertine terraces, if the road from Bamiyan is open.",
+      "requires": [
+        "guide",
+        "weather-dependent",
+        "special-equipment"
+      ]
+    },
+    {
+      "name": "Bamiyan cliff walks",
+      "description": "Short hikes to the Buddha niches, Shahr-e Gholghola and the Dragon Valley, in cold, dry air at 2,500 m.",
+      "requires": [
+        "guide",
+        "fitness"
+      ]
+    }
+  ],
+  "signatureExperiences": [
+    {
+      "title": "The Bamiyan valley",
+      "description": "Two or three days among the Buddha niches, the cave monasteries in the cliff, the ruined citadel of Shahr-e Gholghola and the Red City of Shahr-e Zuhak.",
+      "whyDistinctive": "One of the great Buddhist sites of the Silk Road, in a high, quiet valley under snow-covered peaks.",
+      "location": "Bamiyan, central highlands",
+      "howToOrganise": "Only with a local guide and driver arranged through an operator, with provincial travel letters. Not possible to recommend: foreign tourists were killed in an attack in Bamiyan in May 2024 and every government consulted advises against all travel.",
+      "costPerPersonEUR": 40,
+      "costNote": "Site tickets and guide share are planning estimates; no official 2026 ticket price was found.",
+      "requiresGuide": true,
+      "requiresPermit": true,
+      "imageId": "D59-02",
+      "sourceIds": [
+        "S07",
+        "S08"
+      ]
+    },
+    {
+      "title": "Band-e Amir's frozen lakes",
+      "description": "A day trip from Bamiyan to the six travertine-dammed lakes of Afghanistan's first national park, walking the shores in snow.",
+      "whyDistinctive": "Deep-blue lakes behind natural mineral dams at about 2,900 m, with almost no other visitors in winter.",
+      "location": "Band-e Amir National Park, Bamiyan province",
+      "howToOrganise": "By 4x4 with driver from Bamiyan, about 75 km; the road is often snowbound in February and March, so it is a weather-dependent day.",
+      "costPerPersonEUR": 35,
+      "costNote": "Share of a 4x4 day and park ticket, planning estimate.",
+      "requiresGuide": true,
+      "requiresPermit": true,
+      "imageId": "D59-01",
+      "sourceIds": [
+        "S08",
+        "S12"
+      ]
+    },
+    {
+      "title": "Herat, the Timurid city",
+      "description": "The Friday Mosque and its tile workshop, the Ikhtiyaruddin citadel, the Musalla minarets and Gawhar Shad's mausoleum, and the glass-blowers of the old city.",
+      "whyDistinctive": "The finest surviving Timurid architecture outside Uzbekistan and Iran, with crafts still practised in place.",
+      "location": "Herat",
+      "howToOrganise": "Domestic flight from Kabul or Mazar-i-Sharif and a local guide; Herat also has a permit office for provincial letters.",
+      "costPerPersonEUR": 30,
+      "costNote": "Site tickets and guide share, planning estimate.",
+      "requiresGuide": true,
+      "requiresPermit": true,
+      "imageId": "D59-08",
+      "sourceIds": [
+        "S08"
+      ]
+    },
+    {
+      "title": "Mazar-i-Sharif and Balkh",
+      "description": "The blue-tiled Shrine of Hazrat Ali at Mazar and, a short drive west, the walls of ancient Balkh and the ninth-century Noh Gonbad mosque.",
+      "whyDistinctive": "A city of pilgrims beside the ruins of Bactra, one of the oldest cities in Central Asia.",
+      "location": "Mazar-i-Sharif and Balkh, Balkh province",
+      "howToOrganise": "Reached through the Salang tunnel from Kabul by hired driver (snow permitting) or by domestic flight; local guide required for Balkh.",
+      "costPerPersonEUR": 25,
+      "costNote": "Planning estimate.",
+      "requiresGuide": true,
+      "requiresPermit": true,
+      "imageId": "D59-06",
+      "sourceIds": [
+        "S08",
+        "S12"
+      ]
+    }
+  ],
+  "travelStyle": {
+    "primary": "guided-expedition",
+    "tags": [
+      "guided-expedition",
+      "hired-driver",
+      "road-trip",
+      "hiking"
+    ],
+    "summary": "A guided trip with a local fixer and hired 4x4 with driver, plus one domestic flight; no self-drive and no independent camping."
+  },
+  "transport": {
+    "summary": "International access is by air to Kabul via Dubai, Sharjah or Istanbul. Inside the country a hired 4x4 with driver covers Kabul, Panjshir, Bamiyan, Band-e Amir and the Salang road to Mazar; Herat is reached by domestic flight. Checkpoints are frequent and foreigners need letters from the provincial culture departments.",
+    "modes": [
+      {
+        "mode": "4x4 with driver",
+        "description": "Kabul to Bamiyan (about 180 km, 5-6 h in good conditions), Bamiyan to Band-e Amir (about 75 km), Kabul to Mazar through the Salang tunnel (about 420 km, 8-10 h)."
+      },
+      {
+        "mode": "Domestic flights",
+        "description": "Kabul or Mazar-i-Sharif to Herat on Ariana Afghan Airlines or Kam Air; schedules change often."
+      },
+      {
+        "mode": "Walking",
+        "description": "Short guided walks at Bamiyan and Band-e Amir."
+      }
+    ],
+    "carRental": "Self-drive is not feasible: no rental market for foreigners, checkpoints, winter passes and security risk. A driver arranged by the guide would be used.",
+    "sourceIds": [
+      "S02",
+      "S12"
+    ]
+  },
+  "drivingRequirements": {
+    "selfDriveFeasible": false,
+    "summary": "Self-drive is not feasible on this route.",
+    "internationalDrivingPermit": "Not relevant; no self-drive is planned.",
+    "licenceNotes": "Two of the four hold car licences; neither would drive in Afghanistan.",
+    "motorcycleNotes": "No motorcycle or scooter riding without the required licence; none is planned.",
+    "recommendedApproach": "A hired 4x4 with an experienced local driver and guide, only if official advice were ever to change.",
+    "sourceIds": [
+      "S02"
+    ]
+  },
+  "accommodation": {
+    "summary": "Guesthouses and mid-range hotels in Kabul, Mazar-i-Sharif and Herat; small family guesthouses in Bamiyan, many without reliable heating. No camping in winter.",
+    "types": [
+      "City hotels",
+      "Guesthouses",
+      "Family-run guesthouses in Bamiyan"
+    ]
+  },
+  "camping": {
+    "feasibility": "not-recommended",
+    "nights": 0,
+    "summary": "No camping: winter temperatures on the highlands fall to about -15 C, and camping outside guesthouses is not advisable given the security situation and checkpoints."
+  },
+  "physicalDifficulty": {
+    "level": 2,
+    "label": "moderate",
+    "summary": "Mostly vehicle travel and short walks, but in cold weather at 2,500-2,900 m, with long, uncomfortable winter drives. The real constraint is security, not difficulty."
+  },
+  "itinerary": {
+    "kind": "informational",
+    "summary": "A conceptual outline of regions and themes only; it is not a bookable plan because every official advisory consulted advises against all travel to Afghanistan.",
+    "days": [],
+    "overview": [
+      {
+        "name": "Kabul and the Panjshir valley",
+        "description": "Babur's Gardens, the restored Murad Khani quarter and bird market, and a day in the Panjshir valley north-east of the capital; Kabul was struck by Pakistani air strikes in October 2025 and February 2026."
+      },
+      {
+        "name": "Bamiyan and Band-e Amir",
+        "description": "The Buddha niches, cave monasteries and citadels of the Bamiyan valley and the frozen lakes of Band-e Amir; passes and the park road are snow-dependent, and Bamiyan was the scene of the May 2024 attack on foreign tourists."
+      },
+      {
+        "name": "The Salang crossing, Mazar-i-Sharif and Balkh",
+        "description": "The Hindu Kush road north through the Salang tunnel to the Blue Mosque of Mazar and ancient Balkh; the tunnel closes in snow and avalanches."
+      },
+      {
+        "name": "Herat",
+        "description": "The Timurid city of the Friday Mosque, citadel and Musalla minarets, reached by domestic flight."
+      },
+      {
+        "name": "Optional: Minaret of Jam and the Wakhan Corridor",
+        "description": "The 65-m Ghurid minaret in Ghor and the high Wakhan valley in Badakhshan are both in practice inaccessible in February and March and are shown for completeness only."
+      }
+    ]
+  },
+  "route": {
+    "stops": [
+      {
+        "id": "s1",
+        "name": "Kabul International Airport (KBL)",
+        "lat": 34.5658,
+        "lng": 69.2131,
+        "kind": "airport",
+        "days": [],
+        "description": "Arrival and departure airport, served from Dubai, Sharjah, Istanbul and other regional hubs.",
+        "activities": [],
+        "culturalImportance": "",
+        "geography": "",
+        "transport": "",
+        "accommodation": "",
+        "estimatedCostEUR": null,
+        "costNote": "",
+        "imageIds": []
+      },
+      {
+        "id": "s2",
+        "name": "Kabul: Babur's Gardens and the old city",
+        "lat": 34.503,
+        "lng": 69.158,
+        "kind": "city",
+        "days": [],
+        "description": "The Mughal emperor Babur's terraced garden and tomb, and the restored Murad Khani quarter of the old city.",
+        "activities": [],
+        "culturalImportance": "",
+        "geography": "",
+        "transport": "",
+        "accommodation": "",
+        "estimatedCostEUR": null,
+        "costNote": "",
+        "imageIds": [
+          "D59-11"
+        ]
+      },
+      {
+        "id": "s3",
+        "name": "Panjshir valley (Bazarak)",
+        "lat": 35.3128,
+        "lng": 69.5158,
+        "kind": "natural-site",
+        "days": [],
+        "description": "A Hindu Kush river valley north-east of Kabul; foreigners need a separate permission to enter.",
+        "activities": [],
+        "culturalImportance": "",
+        "geography": "",
+        "transport": "",
+        "accommodation": "",
+        "estimatedCostEUR": null,
+        "costNote": "",
+        "imageIds": [
+          "D59-10"
+        ]
+      },
+      {
+        "id": "s4",
+        "name": "Bamiyan: Buddha niches and cave monasteries",
+        "lat": 34.832,
+        "lng": 67.8267,
+        "kind": "archaeological-site",
+        "days": [],
+        "description": "UNESCO World Heritage site at about 2,500 m; the two monumental Buddhas were destroyed in 2001.",
+        "activities": [],
+        "culturalImportance": "",
+        "geography": "",
+        "transport": "",
+        "accommodation": "",
+        "estimatedCostEUR": null,
+        "costNote": "",
+        "imageIds": [
+          "D59-02",
+          "D59-03",
+          "D59-13",
+          "D59-15"
+        ]
+      },
+      {
+        "id": "s5",
+        "name": "Band-e Amir National Park",
+        "lat": 34.8397,
+        "lng": 67.2308,
+        "kind": "national-park",
+        "days": [],
+        "description": "Six travertine-dammed lakes at about 2,900 m, frozen in winter; the access road is often snowbound.",
+        "activities": [],
+        "culturalImportance": "",
+        "geography": "",
+        "transport": "",
+        "accommodation": "",
+        "estimatedCostEUR": null,
+        "costNote": "",
+        "imageIds": [
+          "D59-01",
+          "D59-04"
+        ]
+      },
+      {
+        "id": "s6",
+        "name": "Salang tunnel",
+        "lat": 35.3221,
+        "lng": 69.0269,
+        "kind": "viewpoint",
+        "days": [],
+        "description": "The Hindu Kush crossing at about 3,400 m on the Kabul-Mazar road; closed at times by snow and avalanches.",
+        "activities": [],
+        "culturalImportance": "",
+        "geography": "",
+        "transport": "",
+        "accommodation": "",
+        "estimatedCostEUR": null,
+        "costNote": "",
+        "imageIds": [
+          "D59-05"
+        ]
+      },
+      {
+        "id": "s7",
+        "name": "Mazar-i-Sharif: the Blue Mosque",
+        "lat": 36.7083,
+        "lng": 67.1111,
+        "kind": "religious-site",
+        "days": [],
+        "description": "The blue-tiled Shrine of Hazrat Ali, the main city of the north.",
+        "activities": [],
+        "culturalImportance": "",
+        "geography": "",
+        "transport": "",
+        "accommodation": "",
+        "estimatedCostEUR": null,
+        "costNote": "",
+        "imageIds": [
+          "D59-06"
+        ]
+      },
+      {
+        "id": "s8",
+        "name": "Balkh",
+        "lat": 36.7581,
+        "lng": 66.8981,
+        "kind": "archaeological-site",
+        "days": [],
+        "description": "Ancient Bactra: city walls, the Noh Gonbad mosque and the Khwaja Parsa shrine.",
+        "activities": [],
+        "culturalImportance": "",
+        "geography": "",
+        "transport": "",
+        "accommodation": "",
+        "estimatedCostEUR": null,
+        "costNote": "",
+        "imageIds": [
+          "D59-07"
+        ]
+      },
+      {
+        "id": "s9",
+        "name": "Herat: Friday Mosque and citadel",
+        "lat": 34.3431,
+        "lng": 62.1958,
+        "kind": "historic-site",
+        "days": [],
+        "description": "Timurid city with the Friday Mosque, the Ikhtiyaruddin citadel and the Musalla minarets.",
+        "activities": [],
+        "culturalImportance": "",
+        "geography": "",
+        "transport": "",
+        "accommodation": "",
+        "estimatedCostEUR": null,
+        "costNote": "",
+        "imageIds": [
+          "D59-08",
+          "D59-09",
+          "D59-14"
+        ]
+      },
+      {
+        "id": "s10",
+        "name": "Herat airport (HEA)",
+        "lat": 34.21,
+        "lng": 62.2283,
+        "kind": "airport",
+        "days": [],
+        "description": "Domestic flights to Kabul; some regional international flights.",
+        "activities": [],
+        "culturalImportance": "",
+        "geography": "",
+        "transport": "",
+        "accommodation": "",
+        "estimatedCostEUR": null,
+        "costNote": "",
+        "imageIds": []
+      },
+      {
+        "id": "s11",
+        "name": "Minaret of Jam (optional)",
+        "lat": 34.3966,
+        "lng": 64.5161,
+        "kind": "historic-site",
+        "days": [],
+        "description": "A 65-m twelfth-century Ghurid minaret in a remote Ghor gorge, UNESCO site in danger; in practice inaccessible in winter.",
+        "activities": [],
+        "culturalImportance": "",
+        "geography": "",
+        "transport": "",
+        "accommodation": "",
+        "estimatedCostEUR": null,
+        "costNote": "",
+        "imageIds": [
+          "D59-12"
+        ]
+      },
+      {
+        "id": "s12",
+        "name": "Wakhan Corridor (optional)",
+        "lat": 37.0,
+        "lng": 73.0,
+        "kind": "region",
+        "days": [],
+        "description": "The high valley between Tajikistan and Pakistan in Badakhshan; deep winter in February and March, shown for completeness only.",
+        "activities": [],
+        "culturalImportance": "",
+        "geography": "",
+        "transport": "",
+        "accommodation": "",
+        "estimatedCostEUR": null,
+        "costNote": "",
+        "imageIds": []
+      }
+    ],
+    "legs": [],
+    "routingNote": "Geographical overview of the places the concept would link; no connections are drawn because the route is not offered."
+  },
+  "budget": {
+    "currency": "EUR",
+    "groupSize": 4,
+    "priceDate": "2026-11-29",
+    "flights": {
+      "methodology": "Reference departure Paris CDG; return economy fare per person via a Gulf or Istanbul connection; planning estimate only, no quote obtained. Indicative, the route is excluded.",
+      "referenceDeparture": {
+        "name": "Paris Charles de Gaulle",
+        "iata": "CDG"
+      },
+      "arrival": {
+        "name": "Kabul International Airport",
+        "iata": "KBL"
+      },
+      "returnFrom": {
+        "name": "Kabul International Airport",
+        "iata": "KBL"
+      },
+      "routing": "return",
+      "indicativeDates": "13-26 March 2027 (after Eid al-Fitr)",
+      "airlinesOrSource": "Paris to Dubai (several carriers), then flydubai Dubai-Kabul; fare snapshots on flydubai's pages only, no 2027 quote. Other Gulf and Istanbul connections may exist but were not verified.",
+      "connections": "1 stop (Dubai); an overnight in Dubai may be needed to obtain the visa",
+      "journeyTime": "About 10-14 h with one connection",
+      "baggage": "One checked bag usually included on through tickets via Dubai; hand baggage only assumed in the economical case.",
+      "perPersonEUR": {
+        "economical": 700,
+        "realistic": 950,
+        "comfortable": 1300
+      },
+      "confidence": "estimate",
+      "checkedAt": "2026-11-29",
+      "priceNote": "Planning guess; no live quote. Schedules into Kabul change often, and a night in Dubai may be needed for the visa.",
+      "alternatives": [],
+      "sourceIds": [
+        "S13"
+      ]
+    },
+    "lines": [
+      {
+        "id": "b1",
+        "category": "baggage",
+        "label": "Checked bag, return flight",
+        "sharing": "individual",
+        "basis": "per-person",
+        "unit": "bag",
+        "quantity": {
+          "economical": 0,
+          "realistic": 1,
+          "comfortable": 1
+        },
+        "unitCostEUR": {
+          "economical": 60,
+          "realistic": 60,
+          "comfortable": 60
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Planning figure; often included on a through ticket via Dubai.",
+        "sourceIds": []
+      },
+      {
+        "id": "b2",
+        "category": "domestic-flights",
+        "label": "Herat-Kabul one-way flight",
+        "sharing": "individual",
+        "basis": "per-person",
+        "unit": "flight",
+        "quantity": 1,
+        "unitCostEUR": {
+          "economical": 90,
+          "realistic": 120,
+          "comfortable": 160
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Planning estimate; no fare was verified.",
+        "sourceIds": []
+      },
+      {
+        "id": "b3",
+        "category": "vehicle-rental",
+        "label": "No self-drive",
+        "sharing": "shared",
+        "basis": "per-day",
+        "unit": "none",
+        "quantity": 0,
+        "unitCostEUR": {
+          "economical": 0,
+          "realistic": 0,
+          "comfortable": 0
+        },
+        "status": "not-applicable",
+        "confidence": "estimate",
+        "note": "Self-drive is not feasible.",
+        "sourceIds": []
+      },
+      {
+        "id": "b4",
+        "category": "vehicle-insurance",
+        "label": "No self-drive",
+        "sharing": "shared",
+        "basis": "per-day",
+        "unit": "none",
+        "quantity": 0,
+        "unitCostEUR": {
+          "economical": 0,
+          "realistic": 0,
+          "comfortable": 0
+        },
+        "status": "not-applicable",
+        "confidence": "estimate",
+        "note": "Covered by the driver's own vehicle arrangements.",
+        "sourceIds": []
+      },
+      {
+        "id": "b5",
+        "category": "fuel",
+        "label": "Fuel included in driver rate",
+        "sharing": "shared",
+        "basis": "per-day",
+        "unit": "none",
+        "quantity": 0,
+        "unitCostEUR": {
+          "economical": 0,
+          "realistic": 0,
+          "comfortable": 0
+        },
+        "status": "not-applicable",
+        "confidence": "estimate",
+        "note": "Included in the driver line.",
+        "sourceIds": []
+      },
+      {
+        "id": "b6",
+        "category": "tolls-parking",
+        "label": "Not applicable",
+        "sharing": "shared",
+        "basis": "per-day",
+        "unit": "none",
+        "quantity": 0,
+        "unitCostEUR": {
+          "economical": 0,
+          "realistic": 0,
+          "comfortable": 0
+        },
+        "status": "not-applicable",
+        "confidence": "estimate",
+        "note": "Any Salang tunnel or road tolls are included in the driver rate.",
+        "sourceIds": []
+      },
+      {
+        "id": "b7",
+        "category": "public-transport",
+        "label": "Airport and local transfers",
+        "sharing": "individual",
+        "basis": "per-person",
+        "unit": "day",
+        "quantity": {
+          "economical": 3,
+          "realistic": 4,
+          "comfortable": 6
+        },
+        "unitCostEUR": {
+          "economical": 5,
+          "realistic": 5,
+          "comfortable": 5
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Planning estimate.",
+        "sourceIds": []
+      },
+      {
+        "id": "b8",
+        "category": "private-drivers",
+        "label": "4x4 with driver, Kabul, Panjshir, Bamiyan, Band-e Amir, Salang and Mazar",
+        "sharing": "shared",
+        "basis": "per-day",
+        "unit": "day",
+        "quantity": {
+          "economical": 8,
+          "realistic": 10,
+          "comfortable": 11
+        },
+        "unitCostEUR": {
+          "economical": 80,
+          "realistic": 110,
+          "comfortable": 140
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Planning estimate including fuel and winter chains; a local driver in Herat is included in the comfortable case.",
+        "sourceIds": []
+      },
+      {
+        "id": "b9",
+        "category": "accommodation",
+        "label": "Rooms: Kabul, Bamiyan, Mazar-i-Sharif and Herat",
+        "sharing": "shared",
+        "basis": "per-room",
+        "unit": "room-night",
+        "quantity": 24,
+        "unitCostEUR": {
+          "economical": 25,
+          "realistic": 40,
+          "comfortable": 75
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Two twin rooms, twelve nights; heated rooms cost more in Bamiyan.",
+        "sourceIds": []
+      },
+      {
+        "id": "b10",
+        "category": "campsite-fees",
+        "label": "No camping",
+        "sharing": "individual",
+        "basis": "per-person",
+        "unit": "night",
+        "quantity": 0,
+        "unitCostEUR": {
+          "economical": 0,
+          "realistic": 0,
+          "comfortable": 0
+        },
+        "status": "not-applicable",
+        "confidence": "estimate",
+        "note": "No camping in winter on this concept.",
+        "sourceIds": []
+      },
+      {
+        "id": "b11",
+        "category": "camping-equipment",
+        "label": "No camping equipment",
+        "sharing": "individual",
+        "basis": "per-person",
+        "unit": "none",
+        "quantity": 0,
+        "unitCostEUR": {
+          "economical": 0,
+          "realistic": 0,
+          "comfortable": 0
+        },
+        "status": "not-applicable",
+        "confidence": "estimate",
+        "note": "Warm clothing and a sleeping bag for cold guesthouses are personal kit.",
+        "sourceIds": []
+      },
+      {
+        "id": "b12",
+        "category": "food",
+        "label": "Meals",
+        "sharing": "individual",
+        "basis": "per-person",
+        "unit": "day",
+        "quantity": {
+          "economical": 12,
+          "realistic": 12,
+          "comfortable": 12
+        },
+        "unitCostEUR": {
+          "economical": 10,
+          "realistic": 15,
+          "comfortable": 25
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Planning estimate; kebab houses, teahouses and guesthouse meals.",
+        "sourceIds": []
+      },
+      {
+        "id": "b13",
+        "category": "drinking-water",
+        "label": "Bottled water",
+        "sharing": "individual",
+        "basis": "per-person",
+        "unit": "day",
+        "quantity": 12,
+        "unitCostEUR": {
+          "economical": 2,
+          "realistic": 2,
+          "comfortable": 2
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Planning estimate.",
+        "sourceIds": []
+      },
+      {
+        "id": "b14",
+        "category": "entrance-fees",
+        "label": "Bamiyan sites, Band-e Amir, Babur's Gardens, Herat citadel",
+        "sharing": "individual",
+        "basis": "per-person",
+        "unit": "fee",
+        "quantity": 1,
+        "unitCostEUR": {
+          "economical": 30,
+          "realistic": 40,
+          "comfortable": 50
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Planning estimate; no official 2026 ticket prices found.",
+        "sourceIds": []
+      },
+      {
+        "id": "b15",
+        "category": "activities",
+        "label": "Craft workshops and small donations",
+        "sharing": "individual",
+        "basis": "per-person",
+        "unit": "activity",
+        "quantity": 1,
+        "unitCostEUR": {
+          "economical": 10,
+          "realistic": 20,
+          "comfortable": 40
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Planning estimate: Herat tile and glass workshops, Istalif pottery.",
+        "sourceIds": []
+      },
+      {
+        "id": "b16",
+        "category": "guides",
+        "label": "Local guide and fixer, with operator handling",
+        "sharing": "shared",
+        "basis": "per-day",
+        "unit": "day",
+        "quantity": 12,
+        "unitCostEUR": {
+          "economical": 80,
+          "realistic": 150,
+          "comfortable": 250
+        },
+        "status": "applicable",
+        "confidence": "estimate",
+        "note": "Planning estimate for a guide-fixer who handles provincial letters, checkpoints and logistics, including the local operator's margin. The only sourced benchmark, a 12-day specialist group tour at US$4,800 per person before flights, is far higher.",
+        "sourceIds": [
+          "S12"
+        ]
+      },
+      {
+        "id": "b17",
+        "category": "visas",
+        "label": "Afghan tourist visa",
+        "sharing": "individual",
+        "basis": "per-person",
+        "unit": "visa",
+        "quantity": 1,
+        "unitCostEUR": {
+          "economical": null,
+          "realistic": null,
+          "comfortable": null
+        },
+        "status": "unknown",
+        "confidence": "estimate",
+        "note": "Unknown: the fee and process for the group's nationalities were not verified.",
+        "sourceIds": [
+          "S12"
+        ]
+      },
+      {
+        "id": "b18",
+        "category": "permits",
+        "label": "Provincial travel letters and Panjshir permission",
+        "sharing": "individual",
+        "basis": "per-person",
+        "unit": "permit",
+        "quantity": 1,
+        "unitCostEUR": {
+          "economical": null,
+          "realistic": null,
+          "comfortable": null
+        },
+        "status": "unknown",
+        "confidence": "estimate",
+        "note": "Unknown: letters from the de facto culture authorities are needed for provincial travel; any fee was not verified.",
+        "sourceIds": [
+          "S12"
+        ]
+      },
+      {
+        "id": "b19",
+        "category": "travel-insurance",
+        "label": "Insurance covering Afghanistan",
+        "sharing": "individual",
+        "basis": "per-person",
+        "unit": "policy",
+        "quantity": 1,
+        "unitCostEUR": {
+          "economical": null,
+          "realistic": null,
+          "comfortable": null
+        },
+        "status": "unknown",
+        "confidence": "estimate",
+        "note": "Unknown. Standard policies exclude countries under against-all-travel advice; no specialist price was found. Excluded from totals, so every total understates the real cost.",
+        "sourceIds": [
+          "S02",
+          "S05"
+        ]
+      }
+    ],
+    "contingencyPercent": {
+      "economical": 10,
+      "realistic": 15,
+      "comfortable": 15
+    },
+    "assumptions": [
+      "Indicative budget for an excluded route, not a plan; every figure is a planning estimate and none is a quotation.",
+      "Group of four, two twin rooms, a hired 4x4 with driver for ten days, a local guide and fixer for twelve days and one domestic flight.",
+      "Travel insurance, the visa and provincial permits are unknown and not in the totals; the real cost would be higher and insurance may be unobtainable.",
+      "Cash in US dollars or afghani is needed; international cards do not work."
+    ],
+    "unknownCosts": [
+      "Travel insurance covering Afghanistan: standard policies exclude it; no specialist price found.",
+      "Afghan tourist visa fee for the group's nationalities.",
+      "Provincial travel letters and Panjshir permission.",
+      "2027 rates for guides, drivers and domestic flights."
+    ],
+    "materialUncertainty": true,
+    "materialUncertaintyNote": "Insurance, visa and permits are unknown, flights and local services are unquoted, and the route is excluded for security reasons, so no total is reliable.",
+    "exceptionalJustification": "Indicative only, and academic: the realistic estimate is above EUR 2,500 once a guide-fixer, driver and flights are counted, and a specialist group tour costs more still; the route cannot enter the ranking because it is excluded.",
+    "scenarioNotes": {
+      "economical": "Indicative: simple guesthouses, eight driver days, a guide-fixer at a lower rate, flights about EUR 700.",
+      "realistic": "Indicative headline: ten driver days, a guide-fixer for twelve days, mid-range rooms, one domestic flight, flights about EUR 950.",
+      "comfortable": "Indicative: better hotels, specialist-operator guide rates and flights about EUR 1,300; a 12-day specialist group tour (US$4,800 before flights and visa) would cost more."
+    },
+    "sourceIds": [
+      "S12",
+      "S13"
+    ]
+  },
+  "security": {
+    "status": "excluded",
+    "summary": "Excluded: France, the UK, the Netherlands, Australia and Canada advise against all travel to Afghanistan and the US rates it Level 4 Do Not Travel. They cite terrorism (gunmen killed foreign tourists in Bamiyan, on this route, in May 2024), the detention of foreign nationals by the Taliban de facto authorities, cross-border hostilities with Pakistan including air strikes on Kabul, and the absence of any embassy or consular support.",
+    "assessedRoute": "Kabul, the Panjshir valley, Bamiyan and Band-e Amir, the Salang tunnel, Mazar-i-Sharif and Balkh, Herat; optional Minaret of Jam (Ghor) and Wakhan Corridor (Badakhshan).",
+    "checkedAt": "2026-11-29",
+    "advisories": [
+      {
+        "authority": "France Diplomatie",
+        "level": "Formellement déconseillé (red) for the whole territory of Afghanistan (page updated 10 Sep 2026)",
+        "regionsAffected": "Whole country",
+        "routeImpact": "Every stop on the route; the French embassy is closed.",
+        "sourceId": "S01",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "authority": "UK FCDO",
+        "level": "Advises against all travel to Afghanistan, including on organised tours (updated 30 Jul 2026, still current 29 Nov 2026)",
+        "regionsAffected": "Whole country",
+        "routeImpact": "Every stop on the route; heightened risk of detention of British nationals and no in-person consular help.",
+        "sourceId": "S02",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "authority": "Netherlands Worldwide",
+        "level": "Red: do not travel (modified 23 Oct 2026)",
+        "regionsAffected": "Whole country",
+        "routeImpact": "Every stop on the route; Western tourists named as targets and a great risk of imprisonment or hostage-taking.",
+        "sourceId": "S03",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "authority": "US Department of State",
+        "level": "Level 4: Do Not Travel (issued 20 Feb 2026), including wrongful-detention risk (per a search summary; the page was not fetched)",
+        "regionsAffected": "Whole country",
+        "routeImpact": "Every stop on the route.",
+        "sourceId": "S04",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "authority": "Australian Smartraveller",
+        "level": "Do not travel (listed as 29 Jun 2026; per a search summary, the page fetch timed out)",
+        "regionsAffected": "Whole country",
+        "routeImpact": "Every stop on the route.",
+        "sourceId": "S05",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "authority": "Government of Canada",
+        "level": "Avoid all travel (per a search summary; not fetched directly)",
+        "regionsAffected": "Whole country",
+        "routeImpact": "Every stop on the route.",
+        "sourceId": "S06",
+        "checkedAt": "2026-11-29"
+      }
+    ],
+    "conflictRisk": {
+      "level": "high",
+      "note": "Pakistan struck Kabul and Kandahar in October 2025 and Kabul and other provinces in February 2026 after border fighting with Taliban forces; truces have been agreed and broken, Afghan strikes into Pakistan followed in June 2026, and the FCDO and the Netherlands report continuing border clashes that can spread."
+    },
+    "terrorismRisk": {
+      "level": "severe",
+      "note": "Islamic State Khorasan Province carries out attacks across the country, and the Netherlands says Western tourists are seen as targets; on 17 May 2024 gunmen killed three Spanish tourists and three Afghans in Bamiyan, on this route."
+    },
+    "kidnappingRisk": {
+      "level": "severe",
+      "note": "The UK, the Netherlands and the US all warn of the detention of foreign nationals by the de facto authorities, for months or years and without consular access; the Netherlands also reports kidnapping, highest on remote roads between cities and in the provinces."
+    },
+    "regionalRestrictions": [
+      "Whole country: against all travel (France, UK, Netherlands, Australia, Canada) and Level 4 Do Not Travel (US); the UK advice applies to organised tour groups too.",
+      "Foreigners need letters from the de facto authorities to travel between provinces; Panjshir requires a separate permission (operator practice, not verified on an official page).",
+      "No French, British, Dutch or US embassy operates in Kabul; consular help is not available in the country.",
+      "Afghanistan-Pakistan border areas: armed clashes and closed crossings in 2025-2026.",
+      "Photographing government buildings or people without consent can lead to arrest (Netherlands); Taliban rules on dress, music and public behaviour are enforced."
+    ],
+    "ordinaryRisks": [
+      "Winter road closures, avalanches on the Salang and the Bamiyan passes, and long, unsafe drives",
+      "Severe winter air pollution in Kabul",
+      "Earthquakes (Herat in October 2023, the east in August 2025)",
+      "Weak health system and limited emergency care"
+    ],
+    "medicalAccess": "Healthcare is very limited outside Kabul, Mazar and Herat; there is no effective medical evacuation from Bamiyan or Band-e Amir in winter, and standard insurance would not cover it.",
+    "insuranceConsiderations": "The FCDO warns that travelling against its advice may invalidate travel insurance; Smartraveller reports that most policies will not cover Afghanistan. A specialist operator makes insurance mandatory but no insurer was priced.",
+    "reassessmentRequired": "Reassess only if France and the UK lift their advice against all travel for Kabul, Bamiyan, Balkh and Herat, the Netherlands lowers its red code, the US lowers Afghanistan below Level 4 and the risk of detention of foreign nationals is officially judged to have fallen. Even then, recheck before booking and before departure."
+  },
+  "practicalRequirements": {
+    "visa": "A visa is required in advance. One specialist operator has travellers obtain it at the Afghan consulate in Dubai, often the same day, with its invitation letter; fees and requirements depend on nationality and were not verified.",
+    "entry": "Arrival at Kabul with checks by the de facto authorities; tourists then register and obtain travel letters for each province.",
+    "passportValidity": "Typically six months; check before applying.",
+    "permits": [
+      "Provincial travel letters from the de facto culture and information departments.",
+      "Separate permission for the Panjshir valley."
+    ],
+    "insurance": "No insurer covering Afghanistan was priced; see the security section.",
+    "connectivity": "Mobile coverage in cities and along main roads; patchy in the Bamiyan region and absent at Band-e Amir.",
+    "payments": "Cash only: US dollars and afghani; international bank cards do not work.",
+    "medical": "Polio is endemic; a polio booster and other routine vaccinations are advised. Check with a travel clinic.",
+    "fuel": "Fuel is available in towns; included in the driver's rate.",
+    "equipment": [
+      "Winter clothing for -15 C nights and a warm sleeping bag for unheated rooms",
+      "Modest clothing (long trousers and covered shoulders)",
+      "Cash in clean US dollar notes",
+      "Water purification"
+    ]
+  },
+  "advantages": [
+    "Bamiyan, Band-e Amir and Herat are among the most remarkable heritage sites and landscapes in Asia.",
+    "Very few visitors and a genuinely unknown country for most travellers.",
+    "Low local costs for food and guesthouses."
+  ],
+  "disadvantages": [
+    "Every government consulted advises against all travel to Afghanistan.",
+    "Terrorism, including a 2024 attack on foreign tourists in Bamiyan, and the risk of detention by the de facto authorities.",
+    "No consular support, no self-drive and no standard insurance.",
+    "February and early March are deep winter on the highlands, with snow-closed passes, and coincide with a strictly enforced Ramadan.",
+    "Women are excluded from much of public life under Taliban rule, which raises ethical questions about tourism."
+  ],
+  "uncertainties": [
+    "Whether the UK, French, Dutch, Australian and US advice changes",
+    "Whether the Kabul-Bamiyan passes, the Band-e Amir road and the Salang tunnel are open in February or March 2027",
+    "Visa, permit and insurance availability and cost",
+    "The course of the Pakistan-Afghanistan hostilities"
+  ],
+  "images": {
+    "hero": "D59-01",
+    "experience": [
+      "D59-02",
+      "D59-08",
+      "D59-06"
+    ],
+    "journey": [
+      "D59-13",
+      "D59-07",
+      "D59-10"
+    ],
+    "reality": [
+      "D59-05",
+      "D59-12"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Conseils aux voyageurs — Afghanistan",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/afghanistan/",
+      "publisher": "France Diplomatie",
+      "type": "official-advisory",
+      "publishedAt": "2026-09-10",
+      "accessedAt": "2026-11-29",
+      "claims": [
+        "The whole territory of Afghanistan remains formally advised against (red); page updated 10 Sep 2026",
+        "The French embassy in Afghanistan is closed; the EU Delegation is the emergency contact"
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "Afghanistan travel advice",
+      "url": "https://www.gov.uk/foreign-travel-advice/afghanistan",
+      "publisher": "UK Foreign, Commonwealth and Development Office",
+      "type": "official-advisory",
+      "publishedAt": "2026-07-30",
+      "accessedAt": "2026-11-29",
+      "claims": [
+        "FCDO advises against all travel to Afghanistan; the advice also applies to organised tour groups (updated 30 Jul 2026, still current 29 Nov 2026)",
+        "Heightened risk of British nationals being detained, possibly for months or years, and the UK may not be informed",
+        "No British Embassy; in-person consular help is not possible",
+        "Terrorists often target places frequented by foreign nationals; heightened Afghanistan-Pakistan tensions with clashes in border areas",
+        "Travelling against FCDO advice may invalidate travel insurance"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "Reisadvies Afghanistan",
+      "url": "https://www.nederlandwereldwijd.nl/reisadvies/afghanistan",
+      "publisher": "Netherlands Worldwide (Ministry of Foreign Affairs)",
+      "type": "official-advisory",
+      "publishedAt": "2026-10-23",
+      "accessedAt": "2026-11-29",
+      "claims": [
+        "Colour code red for Afghanistan: do not travel (modified 23 Oct 2026, valid 29 Nov 2026)",
+        "Great risk of attacks; Western tourists seen as targets by certain groups",
+        "Western nationals face a great risk of imprisonment, hostage-taking or mistreatment; kidnapping risk highest on remote roads between cities",
+        "Dutch embassy closed, no consular help; regular armed clashes on the Afghanistan-Pakistan border that can spread"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "Afghanistan Travel Advisory",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/afghanistan.html",
+      "publisher": "US Department of State",
+      "type": "official-advisory",
+      "publishedAt": "2026-02-20",
+      "accessedAt": "2026-11-29",
+      "claims": [
+        "Level 4: Do Not Travel, issued 20 Feb 2026, with risk indicators for unrest, crime, terrorism, kidnapping and wrongful detention (read through a search summary; the page was not fetched)"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "Afghanistan travel advice",
+      "url": "https://www.smartraveller.gov.au/destinations/asia/afghanistan",
+      "publisher": "Australian Government Smartraveller",
+      "type": "official-advisory",
+      "publishedAt": "2026-06-29",
+      "accessedAt": "2026-11-29",
+      "claims": [
+        "Do not travel, listed as reissued 29 Jun 2026; high threat of terrorism, kidnapping, arbitrary detention and armed conflict; no part of Afghanistan is safe (read through a search summary; the page fetch timed out)"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "Afghanistan travel advice and advisories",
+      "url": "https://travel.gc.ca/destinations/afghanistan",
+      "publisher": "Government of Canada",
+      "type": "official-advisory",
+      "publishedAt": null,
+      "accessedAt": "2026-11-29",
+      "claims": [
+        "Avoid all travel to Afghanistan (per a search summary; not fetched directly)"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "Three Afghans, three Spanish tourists killed in Bamyan shooting",
+      "url": "https://www.aljazeera.com/news/2024/5/18/three-afghans-three-spanish-tourists-killed-in-bamyan-shooting",
+      "publisher": "Al Jazeera",
+      "type": "news",
+      "publishedAt": "2024-05-18",
+      "accessedAt": "2026-11-29",
+      "claims": [
+        "Gunmen killed three Spanish tourists and three Afghans in Bamiyan on 17 May 2024 (read through a search summary); Islamic State later claimed the attack, per secondary reports"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "List of World Heritage Sites in Afghanistan",
+      "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Afghanistan",
+      "publisher": "Wikipedia",
+      "type": "reference",
+      "publishedAt": null,
+      "accessedAt": "2026-11-29",
+      "claims": [
+        "Minaret of Jam inscribed 2002 and Bamiyan Valley 2003, both on the List in Danger since inscription; the Jam minaret is 65 m tall, completed 1194",
+        "Tentative list: City of Herat, City of Balkh and Band-e Amir (2004), Bagh-e Babur (2009)"
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "Cultural Landscape and Archaeological Remains of the Bamiyan Valley",
+      "url": "https://whc.unesco.org/en/list/208/",
+      "publisher": "UNESCO World Heritage Centre",
+      "type": "unesco",
+      "publishedAt": null,
+      "accessedAt": "2026-11-29",
+      "claims": [
+        "Official UNESCO entry; the page was blocked by a bot challenge on 29 Nov 2026, so details were taken from S08"
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "Airstrikes hit Afghanistan hours after it attacked Pakistan",
+      "url": "https://jamaica-gleaner.com/article/news/20260226/airstrikes-hit-afghanistan-hours-after-it-attacked-pakistan",
+      "publisher": "Associated Press via The Gleaner",
+      "type": "news",
+      "publishedAt": "2026-02-26",
+      "accessedAt": "2026-11-29",
+      "claims": [
+        "Afghan forces attacked across the border in February 2026 after Pakistani air strikes; Pakistan then struck Kabul and two other provinces"
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "Afghanistan strikes targets in Pakistan, raising cross-border tension",
+      "url": "https://www.aljazeera.com/news/2026/6/19/afghanistan-strikes-targets-in-pakistan-raising-cross-border-tension",
+      "publisher": "Al Jazeera",
+      "type": "news",
+      "publishedAt": "2026-06-19",
+      "accessedAt": "2026-11-29",
+      "claims": [
+        "Afghan strikes on targets inside Pakistan in June 2026, continuing the cross-border hostilities (search summary)"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "Travel Afghanistan Tour, 26 January - 6 February 2027",
+      "url": "https://koryogroup.com/tours/travel-afghanistan-tour",
+      "publisher": "Koryo Tours",
+      "type": "operator",
+      "publishedAt": null,
+      "accessedAt": "2026-11-29",
+      "claims": [
+        "12-day winter group tour from US$4,800 per person (single rooms, guide, domestic flights, meals included; visa, international flights and mandatory insurance excluded)",
+        "Bamiyan and Band-e Amir not included because of winter weather; a later visit only if roads allow",
+        "Suggested entry via Dubai; visa obtained by the traveller from the Afghan consulate in Dubai, same day, with the operator's invitation letter",
+        "Itineraries not published for safety reasons and subject to change"
+      ]
+    },
+    {
+      "id": "S13",
+      "title": "Flights to Afghanistan",
+      "url": "https://www.flydubai.com/en-ae/flights-to-afghanistan/",
+      "publisher": "flydubai",
+      "type": "transport",
+      "publishedAt": null,
+      "accessedAt": "2026-11-29",
+      "claims": [
+        "flydubai fare pages list Dubai-Kabul with dated one-way fare snapshots (from about US$264 one way in March 2026); not a quote for 2027 (search summary)"
+      ]
+    },
+    {
+      "id": "S14",
+      "title": "Kabul: climate",
+      "url": "https://en.wikipedia.org/wiki/Kabul#Climate",
+      "publisher": "Wikipedia (NOAA normals)",
+      "type": "meteorological",
+      "publishedAt": null,
+      "accessedAt": "2026-11-29",
+      "claims": [
+        "Kabul mean high 6.4 C and low -3.2 C in February, 13.0 C and 1.6 C in March; precipitation 64 mm and 79 mm"
+      ]
+    },
+    {
+      "id": "S15",
+      "title": "Bamyan: climate",
+      "url": "https://en.wikipedia.org/wiki/Bamyan#Climate",
+      "publisher": "Wikipedia (Hong Kong Observatory normals)",
+      "type": "meteorological",
+      "publishedAt": null,
+      "accessedAt": "2026-11-29",
+      "claims": [
+        "Bamiyan mean high 2.0 C and low -6.1 C in February, 7.9 C and -3.8 C in March; precipitation 59 mm and 81 mm"
+      ]
+    },
+    {
+      "id": "S16",
+      "title": "Herat and Mazar-i-Sharif: climate",
+      "url": "https://en.wikipedia.org/wiki/Herat#Climate",
+      "publisher": "Wikipedia (NOAA normals)",
+      "type": "meteorological",
+      "publishedAt": null,
+      "accessedAt": "2026-11-29",
+      "claims": [
+        "Herat mean high 11.9 C and low -0.6 C in February, 17.9 C and 3.8 C in March; Mazar-i-Sharif (article of the same name) 10.7/0.0 C in February and 16.3/5.1 C in March"
+      ]
+    },
+    {
+      "id": "S17",
+      "title": "Ceasefire declared after Pakistan hits targets in Kabul, Kandahar",
+      "url": "https://www.dawn.com/news/1949227",
+      "publisher": "Dawn",
+      "type": "news",
+      "publishedAt": "2025-10",
+      "accessedAt": "2026-11-29",
+      "claims": [
+        "Pakistani strikes on Kabul and Kandahar in October 2025 followed by a temporary ceasefire (search summary)"
+      ]
+    }
+  ],
+  "portfolioNote": "Added at the group's request on 2026-11-29; classified excluded like Iraq (D02), Pakistan (D22), Mali (D51) and Venezuela (D54). The Bamiyan, Band-e Amir and Herat heritage is the draw, but every official advisory consulted is against all travel to Afghanistan.",
+  "origin": {
+    "type": "participant-proposal",
+    "proposedAt": "2026-11-29"
+  }
+}

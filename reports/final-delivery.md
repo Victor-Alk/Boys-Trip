@@ -6,14 +6,14 @@ Date: 2026-11-27 (updated 2026-11-28) · Live site: https://victor-alk.github.io
 
 | Item | Status |
 |---|---|
-| Destinations / slides | 58 / 174: the 20 principal destinations (D01–D20) plus 38 later additions requested by the group (D21–D58), all rendered by one reusable 3-slide component |
-| Licensed photographs | 711 (Wikimedia Commons; 11–16 per destination, each with a descriptive caption; register in `docs/image-credits/README.md`) |
-| Sources | 1,079 (register in `docs/research/source-register.md`) |
-| Security | 34 eligible · 17 conditional · 7 excluded (Iraq, Saudi Arabia, Ethiopia, Pakistan, Lebanon & Syria, Mali, Venezuela). Later additions were assessed by their research agents with the same method; only D01–D20 had A21's second verification pass |
-| Budget (realistic, flights incl.) | 16 ≤ €2,000 · 26 at €2,001–2,500 · 16 > €2,500 |
+| Destinations / slides | 59 / 177: the 20 principal destinations (D01–D20) plus 39 later additions requested by the group (D21–D59), all rendered by one reusable 3-slide component |
+| Licensed photographs | 738 (Wikimedia Commons; 11–16 per destination, each with a descriptive caption; register in `docs/image-credits/README.md`) |
+| Sources | 1,096 (register in `docs/research/source-register.md`) |
+| Security | 34 eligible · 17 conditional · 8 excluded (Iraq, Saudi Arabia, Ethiopia, Pakistan, Lebanon & Syria, Mali, Venezuela, Afghanistan). Later additions were assessed by their research agents with the same method; only D01–D20 had A21's second verification pass |
+| Budget (realistic, flights incl.) | 16 ≤ €2,000 · 26 at €2,001–2,500 · 17 > €2,500 |
 | Rankable today | 20 (eligible, ≤ €2,500, no material budget uncertainty) |
 | Website build | Passing (local and GitHub Actions) |
-| Backend | Deployed as an Apps Script web app on the existing spreadsheet; real sign-in and evaluation verified on the live site (2026-11-28). Re-deployed the same day with all 57 destinations, proposals and the admin API: the new web-app URL answers `health`/`config` (57 destination ids), an admin call succeeds, novelty is uploaded for 57 destinations, and the site's build points at the new URL. A real vote on a D21+ destination was saved on the live site (confirmed by the user, 2026-11-28). D58 (Thailand) was registered through the admin API and novelty uploaded for 58 destinations (2026-11-28). Blind voting is off (`BLIND_VOTING_ENABLED=false`, set by the user on 2026-11-29): each vote is visible to the signed-in participants as soon as it is saved |
+| Backend | Deployed as an Apps Script web app on the existing spreadsheet; real sign-in and evaluation verified on the live site (2026-11-28). Re-deployed the same day with all 57 destinations, proposals and the admin API: the new web-app URL answers `health`/`config` (57 destination ids), an admin call succeeds, novelty is uploaded for 57 destinations, and the site's build points at the new URL. A real vote on a D21+ destination was saved on the live site (confirmed by the user, 2026-11-28). D58 (Thailand) was registered through the admin API (2026-11-28) and D59 (Afghanistan) on 2026-11-29; novelty is uploaded for 59 destinations. Blind voting is off (`BLIND_VOTING_ENABLED=false`, set by the user on 2026-11-29): each vote is visible to the signed-in participants as soon as it is saved |
 | Deployment | GitHub Pages live via `.github/workflows/deploy.yml`, connected to the backend through the repository variable `VITE_APPS_SCRIPT_URL` (no longer in demo mode) |
 
 ## Agent execution report (agents actually spawned)
@@ -25,7 +25,7 @@ Date: 2026-11-27 (updated 2026-11-28) · Live site: https://victor-alk.github.io
 | A21 (verification) | Re-checked all security calls with FCDO, France Diplomatie text, Netherlands, US data feed; budgets; seasonality; sources; images; portfolio review | `docs/verification/*`, `docs/research/portfolio-review.md`, `reports/research-completeness.md` | Smartraveller never reachable |
 | A23 (backend) | Apps Script backend, emulator, API client, access-code script, registry | `backend/**`, `src/lib/api.ts`, `docs/deployment`, `docs/architecture/cross-origin.md` | Real Google deployment untested |
 | Backend bundle session | Single paste-ready file + step-by-step guide | `backend/dist/*`, `docs/deployment/apps-script.md` | — |
-| Later-addition research agents (one per destination, D21–D58) | Same brief and schema as A01–A20; participant-requested destinations | `data/destinations/D21…D58`, `docs/research/*`, `data/images/*` | Same source gaps as A01–A20; no second verification pass |
+| Later-addition research agents (one per destination, D21–D59) | Same brief and schema as A01–A20; participant-requested destinations | `data/destinations/D21…D59`, `docs/research/*`, `data/images/*` | Same source gaps as A01–A20; no second verification pass |
 | Photo-enrichment agents | Brought every principal destination to 12–16 photos with 1–2-sentence captions tied to the itinerary | `data/images/manifests/*`, destination image references | Most new photos matched to places by their Commons descriptions, not viewed |
 | A24 (independent QA) | Red-team review, 80-route render sweep, blind-voting leak checks, mobile, WebGL, sub-path, screenshots | `reports/quality-assurance.md`, `docs/qa/screenshots/`, `tests/e2e/qa-*` | See QA section |
 
@@ -38,7 +38,7 @@ Commands: `npm run dev`, `npm run build`, `npm test`, `npm run test:e2e`, `npm r
 
 ## Quality assurance
 
-- Unit + backend tests: **236 passed** (`npx vitest run`, 2026-11-29); data validation 58/58 in CI; typecheck clean.
+- Unit + backend tests: **237 passed** (`npx vitest run`, 2026-11-29); data validation 59/59; typecheck clean.
 - E2E (Playwright, demo mode against the production build): core voting flow (save, revise, blind until 4/4, reveal) passes; A24's sweep renders every destination × 3 slides + evaluation (it now counts the destinations on disk instead of assuming 20) and passes in CI; blind-voting leak checks pass under 8 reveal-policy combinations. `tests/e2e/vote.spec.ts` checks the Vote page: with blind voting off, a vote saved with “Save & next” appears at once on the leaderboard with each person's score; with it on, the leaderboard shows only your own score. All passed in CI on 2026-11-29 (Test run 46291015587). `tests/e2e/globe-journey.spec.ts` checks that selecting a destination draws its stops on the globe, that a stop opens a card with its description and photograph, and that Next and the day-by-day link work.
 - Fixed after QA: float-safe tie-breaking (frontend + backend), registry drift test now always runs, demo-mode wording, skip-link routing, itinerary-map WebGL fallback, CI runs tests on `main`, participant switch no longer shows the previous person's answers.
 - Fixed later: the phone "Next →" scroll (A24-QA-06); e2e tests that assumed exactly 20 destinations or unique country names (now compared by id); phones get a marker preview card, a full-screen globe and route map, and a folding legend (checked at 375 px in the in-app browser; the globe animation itself was not watched because the browser pane was hidden). Globe pins were drawn off their coordinates by half the width of their hidden label; they now sit exactly on the place (2026-11-29).
@@ -61,7 +61,7 @@ Done: backend pasted and set up, access codes generated, web app deployed with a
 2. ~~Paste the backend and run setup~~ — done (guide: `docs/deployment/apps-script.md`; re-paste `backend/dist/ExpeditionBackend.gs` after backend changes).
 3. ~~Generate access codes~~ — done. Give each friend only their own code, privately.
 4. ~~Re-paste the backend and add `ADMIN_KEY_HASH`~~ — done (2026-11-28, new deployment URL now in `VITE_APPS_SCRIPT_URL`). The previous deployment still runs the old code; archive it under Deploy › Manage deployments.
-5. ~~Upload novelty~~ — done for 58 destinations (`npm run prompts -- novelty`; rerun after adding destinations).
+5. ~~Upload novelty~~ — done for 59 destinations (`npm run prompts -- novelty`; rerun after adding destinations).
 6. ~~Deploy as web app and connect the site~~ — done: the `/exec` URL is set as the repository variable `VITE_APPS_SCRIPT_URL` (Settings › Secrets and variables › Actions › Variables); changing it requires re-running the deploy workflow.
 7. ~~Test one real evaluation~~ — done. `SHEET_NAMESPACE=TEST_` is still set in Script Properties, so the group's real votes are in the `TEST_` tabs; leave it set, because removing it now would switch to empty tabs and hide the votes already cast.
 8. Decide departure airports and replace the CDG reference fares with real quotes.

@@ -65,4 +65,5 @@ var DESTINATION_REGISTRY = {
   "D56": {"name":"Chile","title":"Chile — Granite Towers, Gravel Roads and Hanging Glaciers","version":"1.0.0","securityStatus":"eligible","realisticTotalEUR":3318.46,"budgetStatus":"outside-budget","materialUncertainty":true,"pending":false},
   "D57": {"name":"Argentina","title":"Argentina — Carnival of the Devils in the Painted Quebrada","version":"1.0.0","securityStatus":"eligible","realisticTotalEUR":2434.18,"budgetStatus":"exceptional","materialUncertainty":false,"pending":false},
   "D58": {"name":"Thailand","title":"Thailand — Lady Boys Trip","version":"1.0.0","securityStatus":"eligible","realisticTotalEUR":2123.83,"budgetStatus":"exceptional","materialUncertainty":false,"pending":false},
+  "D59": {"name":"Afghanistan","title":"Afghanistan — Buddha Niches, Frozen Lakes and the Tilework of Herat","version":"1.0.0","securityStatus":"excluded","realisticTotalEUR":2593.35,"budgetStatus":"outside-budget","materialUncertainty":true,"pending":false},
 };
