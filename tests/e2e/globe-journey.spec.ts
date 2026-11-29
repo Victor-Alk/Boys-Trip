@@ -7,8 +7,9 @@ import { join } from 'node:path';
 import { expect, test } from '@playwright/test';
 
 const dir = join(process.cwd(), 'data/destinations');
-const file = readdirSync(dir).find((f) => f.startsWith('D07-'))!;
-const stops = (JSON.parse(readFileSync(join(dir, file), 'utf8')) as { route: { stops: { id: string; name: string; imageIds: string[] }[] } }).route.stops;
+const stopsOf = (id: string) =>
+  (JSON.parse(readFileSync(join(dir, readdirSync(dir).find((f) => f.startsWith(`${id}-`))!), 'utf8')) as { route: { stops: { id: string; name: string; imageIds: string[] }[] } }).route.stops;
+const stops = stopsOf('D07');
 // The first stop (after the arrival) that has photographs and a stop after it.
 const i = stops.findIndex((s, k) => k > 0 && s.imageIds.length > 0 && k < stops.length - 1);
 
@@ -20,6 +21,15 @@ test('clicking a destination draws its journey; a stop opens a card with its des
   await expect(page.locator('.ge-gstop')).toHaveCount(stops.length, { timeout: 30_000 });
   await expect(page.locator('.ge-marker[data-id="D07"]')).toHaveClass(/has-route/);
   await expect(page.locator('#globe-legend')).toContainText('Journey · Jordan');
+
+  // Hovering another marker previews its whole route (plain dots, not clickable); leaving it clears the preview.
+  const egypt = page.locator('.ge-marker[data-id="D09"]');
+  await egypt.dispatchEvent('pointerenter');
+  await expect(page.locator('.ge-gstop.is-preview')).toHaveCount(stopsOf('D09').length, { timeout: 15_000 });
+  await expect(page.getByRole('tooltip')).toContainText('Egypt');
+  await egypt.dispatchEvent('pointerleave');
+  await expect(page.locator('.ge-gstop.is-preview')).toHaveCount(0);
+  await expect(page.locator('.ge-gstop')).toHaveCount(stops.length);
 
   // The globe keeps turning to frame the route, so click through the DOM rather than at a screen position.
   expect(i).toBeGreaterThan(0);

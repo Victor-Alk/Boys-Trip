@@ -95,6 +95,28 @@ export function GlobePanel({ destinations, visibleIds, selectedId, onSelect, tot
     };
   }, [activeId, glOk]);
   const journey = loaded && loaded.id === activeId ? loaded : null;
+
+  // Desktop: hovering a marker previews that trip's whole route (after a short pause, so sweeping the
+  // mouse across the globe doesn't load every journey).
+  const hoverId = hover?.id ?? null;
+  const [hoverLoaded, setHoverLoaded] = useState<{ id: string; d: Destination } | null>(null);
+  useEffect(() => {
+    if (!hoverId || hoverId === activeId || !glOk) return;
+    let alive = true;
+    const t = window.setTimeout(() => {
+      loadDestination(hoverId)
+        .then((d) => alive && setHoverLoaded({ id: hoverId, d }))
+        .catch(() => {});
+    }, 120);
+    return () => {
+      alive = false;
+      window.clearTimeout(t);
+    };
+  }, [hoverId, activeId, glOk]);
+  const hoverRoute = useMemo<GlobeRoute | null>(
+    () => (hoverLoaded && hoverLoaded.id === hoverId && hoverId !== activeId ? { id: hoverLoaded.id, stops: hoverLoaded.d.route.stops, legs: hoverLoaded.d.route.legs } : null),
+    [hoverLoaded, hoverId, activeId],
+  );
   const route = useMemo<GlobeRoute | null>(() => (journey ? { id: journey.id, stops: journey.d.route.stops, legs: journey.d.route.legs } : null), [journey]);
   const stopId = stopSel && stopSel.id === activeId ? stopSel.stop : null;
   const selectStop = (id: string | null) => {
@@ -182,6 +204,7 @@ export function GlobePanel({ destinations, visibleIds, selectedId, onSelect, tot
               satellite={satellite}
               resetSignal={resetSignal}
               route={route}
+              hoverRoute={hoverRoute}
               activeStopId={stopId}
               onStopSelect={selectStop}
               compact={touch}
@@ -307,13 +330,16 @@ export function GlobePanel({ destinations, visibleIds, selectedId, onSelect, tot
         </div>
       )}
 
+      {/* Hover card: docked in the bottom-right corner so it doesn't cover the route being previewed
+          (next to the marker instead while a stop card occupies that corner). */}
       {hovered && hover && (
         <div
           role="tooltip"
-          className="pointer-events-none absolute z-30 w-72 -translate-x-1/2 -translate-y-full rounded-sm border border-white/15 bg-midnight-900/95 p-3 text-xs shadow-2xl backdrop-blur"
-          style={{ left: Math.min(Math.max(hover.x, 150), (panelRef.current?.clientWidth ?? 600) - 150), top: Math.max(hover.y - 10, 150) }}
+          className={`pointer-events-none absolute z-30 w-72 rounded-sm border border-white/15 bg-midnight-900/95 p-3 text-xs shadow-2xl backdrop-blur ${stopId ? '-translate-x-1/2 -translate-y-full' : 'bottom-14 right-3'}`}
+          style={stopId ? { left: Math.min(Math.max(hover.x, 150), (panelRef.current?.clientWidth ?? 600) - 150), top: Math.max(hover.y - 10, 150) } : undefined}
         >
           <DestinationFacts d={hovered} total={totalFor(hovered)} />
+          {hoverRoute && hoverRoute.id === hovered.id && <p className="mt-2 text-[0.68rem] text-ivory/55">Its route is drawn on the globe. Click the marker to open it.</p>}
         </div>
       )}
     </div>

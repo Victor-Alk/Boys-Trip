@@ -335,4 +335,9 @@
 .ge-marker.has-route .ge-pin { opacity: 0.35; }
 .ge-marker.has-route .ge-label { opacity: 0; }
 .ge-marker.is-muted { opacity: 0.55; }
+.ge-marker.is-muted:hover,
+.ge-marker.is-muted:focus-visible { opacity: 1; }
+/* Hover preview of another trip's journey: small plain dots, no numbers, never under the mouse. */
+.ge-gstop.is-preview { width: 8px; height: 8px; pointer-events: none; }
+.ge-gstop.is-preview .ge-stop-num { min-width: 8px; width: 8px; height: 8px; padding: 0; border-width: 1.5px; box-shadow: 0 0 4px rgb(0 0 0 / 0.6); }
 .ge-marker.is-muted.is-dimmed { opacity: 0.22; }

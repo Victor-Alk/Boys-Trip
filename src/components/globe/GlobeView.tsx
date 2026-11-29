@@ -34,6 +34,8 @@ export interface GlobeViewProps {
   satellite: boolean;
   resetSignal: number;
   route: GlobeRoute | null;
+  /** Desktop: the route of the marker under the mouse, drawn as a preview (no camera move, not clickable). */
+  hoverRoute: GlobeRoute | null;
   activeStopId: string | null;
   onStopSelect: (stopId: string | null) => void;
   /** Phones: a preview card covers the lower part of the globe, so routes are framed higher up. */
@@ -88,6 +90,7 @@ function escapeHtml(s: string): string {
 
 interface StopDatum {
   kind: 'stop';
+  preview: boolean;
   key: string;
   stopId: string;
   name: string;
@@ -115,12 +118,14 @@ function prefersReducedMotion() {
   return typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 }
 
-export default function GlobeView({ destinations, selectedId, highlightedIds, onSelect, onHover, satellite, resetSignal, route, activeStopId, onStopSelect, compact, stopCardBelow }: GlobeViewProps) {
+export default function GlobeView({ destinations, selectedId, highlightedIds, onSelect, onHover, satellite, resetSignal, route, hoverRoute, activeStopId, onStopSelect, compact, stopCardBelow }: GlobeViewProps) {
   const wrapRef = useRef<HTMLDivElement>(null);
   const globeRef = useRef<GlobeMethods | undefined>(undefined);
   const [size, setSize] = useState({ w: 600, h: 600 });
   const [countries, setCountries] = useState<object[]>([]);
   const [zoomedIn, setZoomedIn] = useState(false);
+  // Camera altitude in steps of 30%, so route lines keep about the same on-screen width at every zoom.
+  const [altStep, setAltStep] = useState(() => Math.round(Math.log(HOME_VIEW.altitude) / Math.log(1.3)));
   const selectedRef = useRef(selectedId);
   selectedRef.current = selectedId;
   const destsRef = useRef(destinations);
@@ -250,8 +255,17 @@ export default function GlobeView({ destinations, selectedId, highlightedIds, on
       if (known) return known;
       const el = document.createElement('button');
       el.type = 'button';
-      el.className = 'ge-gstop';
+      el.className = s.preview ? 'ge-gstop is-preview' : 'ge-gstop';
       el.dataset.stop = s.stopId;
+      if (s.preview) {
+        // A hover preview: decorative, and never under the mouse (it would steal the marker's hover).
+        el.setAttribute('aria-hidden', 'true');
+        el.innerHTML = '<span class="ge-stop-num"></span>';
+        el.style.pointerEvents = 'none';
+        el.tabIndex = -1;
+        elements.current.set(s.key, el);
+        return el;
+      }
       el.setAttribute('aria-label', `Stop ${s.index + 1}: ${s.name}`);
       el.innerHTML = `<span class="ge-stop-num">${s.glyph}</span><span class="ge-stop-name">${escapeHtml(s.name)}</span>`;
       el.style.pointerEvents = 'auto';
@@ -278,7 +292,12 @@ export default function GlobeView({ destinations, selectedId, highlightedIds, on
       ev.stopPropagation();
       onSelectRef.current(d.id);
     });
-    el.addEventListener('pointerenter', () => onHoverRef.current(d.id, el.getBoundingClientRect()));
+    el.addEventListener('pointerenter', () => {
+      // Stop the idle rotation, or the marker (and its route preview) would drift out from under the mouse.
+      const g = globeRef.current;
+      if (g) (g.controls() as unknown as { autoRotate: boolean }).autoRotate = false;
+      onHoverRef.current(d.id, el.getBoundingClientRect());
+    });
     el.addEventListener('pointerleave', () => onHoverRef.current(null, null));
     el.addEventListener('focus', () => onHoverRef.current(d.id, el.getBoundingClientRect()));
     el.addEventListener('blur', () => onHoverRef.current(null, null));
@@ -288,6 +307,7 @@ export default function GlobeView({ destinations, selectedId, highlightedIds, on
 
   useEffect(() => {
     for (const [key, el] of elements.current) {
+      if (el.classList.contains('is-preview')) continue;
       if (el.classList.contains('ge-gstop')) {
         const active = !!route && key === `${route.id}:${activeStopId}`;
         el.classList.toggle('is-active', active);
@@ -300,7 +320,7 @@ export default function GlobeView({ destinations, selectedId, highlightedIds, on
       el.classList.toggle('is-selected', id === selectedId);
       el.classList.toggle('marker-pulse', id === selectedId && !hasRoute);
       el.classList.toggle('has-route', hasRoute);
-      el.classList.toggle('is-muted', !!route && id !== route.id);
+      el.classList.toggle('is-muted', !!(route || hoverRoute) && id !== route?.id && id !== hoverRoute?.id);
       el.classList.toggle('is-dimmed', !!highlightedIds && !highlightedIds.has(id));
       el.setAttribute('aria-pressed', String(id === selectedId));
       if (el.style.opacity !== '0') {
@@ -311,7 +331,7 @@ export default function GlobeView({ destinations, selectedId, highlightedIds, on
   });
 
   const visibility = useCallback((el: HTMLElement, isVisible: boolean) => {
-    const inert = el.classList.contains('has-route');
+    const inert = el.classList.contains('has-route') || el.classList.contains('is-preview');
     el.style.opacity = isVisible ? '' : '0';
     el.style.pointerEvents = isVisible && !inert ? 'auto' : 'none';
     el.tabIndex = isVisible && !inert ? 0 : -1;
@@ -319,27 +339,32 @@ export default function GlobeView({ destinations, selectedId, highlightedIds, on
 
   const markers = useMemo(() => destinations.map((d) => ({ ...d, lat: d.coordinates.lat, lng: d.coordinates.lng })), [destinations]);
 
-  const stopData = useMemo<StopDatum[]>(
-    () =>
-      route
-        ? route.stops.map((s, i) => ({ kind: 'stop', key: `${route.id}:${s.id}`, stopId: s.id, name: s.name, glyph: STOP_GLYPH[s.kind] ?? String(i + 1), index: i, lat: s.lat, lng: s.lng }))
-        : [],
-    [route],
-  );
+  const stopData = useMemo<StopDatum[]>(() => {
+    const out: StopDatum[] = [];
+    const add = (r: GlobeRoute, preview: boolean) =>
+      r.stops.forEach((s, i) =>
+        out.push({ kind: 'stop', preview, key: `${preview ? 'p:' : ''}${r.id}:${s.id}`, stopId: s.id, name: s.name, glyph: STOP_GLYPH[s.kind] ?? String(i + 1), index: i, lat: s.lat, lng: s.lng }),
+      );
+    if (route) add(route, false);
+    if (hoverRoute && hoverRoute.id !== route?.id) add(hoverRoute, true);
+    return out;
+  }, [route, hoverRoute]);
   const htmlData = useMemo<object[]>(() => (stopData.length ? [...markers, ...stopData] : markers), [markers, stopData]);
 
   const arcs = useMemo<ArcDatum[]>(() => {
-    if (!route) return [];
-    const byId = new Map(route.stops.map((s) => [s.id, s]));
-    return route.legs.flatMap((l, i) => {
-      const a = byId.get(l.from);
-      const b = byId.get(l.to);
-      if (!a || !b) return [];
-      return [{ key: `${route.id}-${i}`, startLat: a.lat, startLng: a.lng, endLat: b.lat, endLng: b.lng, mode: l.mode, length: angularDistance(a.lat, a.lng, b.lat, b.lng) * RAD }];
-    });
-  }, [route]);
-  // Line width in degrees of arc, scaled with the route so it reads the same at every zoom.
-  const stroke = useMemo(() => (route ? Math.min(0.4, Math.max(0.035, routeExtent(route.stops).radius * 0.02)) : 0.1), [route]);
+    const legsOf = (r: GlobeRoute, prefix: string) => {
+      const byId = new Map(r.stops.map((s) => [s.id, s]));
+      return r.legs.flatMap((l, i) => {
+        const a = byId.get(l.from);
+        const b = byId.get(l.to);
+        if (!a || !b) return [];
+        return [{ key: `${prefix}${r.id}-${i}`, startLat: a.lat, startLng: a.lng, endLat: b.lat, endLng: b.lng, mode: l.mode, length: angularDistance(a.lat, a.lng, b.lat, b.lng) * RAD }];
+      });
+    };
+    return [...(route ? legsOf(route, '') : []), ...(hoverRoute && hoverRoute.id !== route?.id ? legsOf(hoverRoute, 'p:') : [])];
+  }, [route, hoverRoute]);
+  // Line width in degrees of arc: proportional to the camera altitude, i.e. roughly constant on screen (≈ 2–3 px).
+  const stroke = Math.min(0.5, Math.max(0.025, 1.3 ** altStep / 6));
 
   return (
     <div ref={wrapRef} className={`ge-globe absolute inset-0 isolate z-0 ${zoomedIn ? 'ge-zoomed' : ''}`}>
@@ -374,7 +399,7 @@ export default function GlobeView({ destinations, selectedId, highlightedIds, on
         arcDashLength={(a: object) => ((a as ArcDatum).mode === 'flight' ? 0.06 : 1)}
         arcDashGap={(a: object) => ((a as ArcDatum).mode === 'flight' ? 0.04 : 0)}
         arcDashAnimateTime={0}
-        arcsTransitionDuration={prefersReducedMotion() ? 0 : 900}
+        arcsTransitionDuration={prefersReducedMotion() ? 0 : 600}
         htmlElementsData={htmlData}
         htmlLat="lat"
         htmlLng="lng"
@@ -384,7 +409,10 @@ export default function GlobeView({ destinations, selectedId, highlightedIds, on
         htmlTransitionDuration={0}
         onGlobeReady={onReady}
         onGlobeClick={() => onStopRef.current(null)}
-        onZoom={(pov) => setZoomedIn(pov.altitude < 1.25)}
+        onZoom={(pov) => {
+          setZoomedIn(pov.altitude < 1.25);
+          setAltStep(Math.round(Math.log(pov.altitude) / Math.log(1.3)));
+        }}
         animateIn={!prefersReducedMotion()}
         rendererConfig={{ antialias: true, alpha: true, powerPreference: 'high-performance' }}
       />
